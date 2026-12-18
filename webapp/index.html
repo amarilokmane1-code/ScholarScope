@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScholarScope · Atlas of world science</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4.2">
+</head>
+<body>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="#atlas">ScholarScope</a>
+  <nav class="scroll" aria-label="Sections">
+   <a href="#atlas">Map</a><a href="#shift">The shift</a><a href="#partners">Partnerships</a><a href="#forecast">Forecast 2027</a><a href="#futures">Any researcher</a><a href="#method">Method</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section id="atlas" class="hero">
+ <div class="wrap">
+  <p class="kicker">The geography of research, 2000–2025, from OpenAlex</p>
+  <h1 id="h-title">Science is a world network</h1>
+  <p class="lede" id="h-lede">Every paper counted by the country of its authors' institutions. Lines join countries that publish together.</p>
+ </div>
+ <div class="wrap mapgrid">
+  <figure class="map" id="map" aria-label="World map of research output and international co-authorship"></figure>
+  <aside class="panel" id="country" aria-live="polite"></aside>
+ </div>
+ <div class="wrap">
+  <div class="legend" id="map-legend"></div>
+  <div class="figs" id="figs"></div>
+ </div>
+</section>
+
+<section id="shift" class="band">
+ <div class="wrap">
+  <h2 id="s-title">The centre of gravity has moved</h2>
+  <p class="lede" id="s-lede">Share of all the world's research papers with at least one author in the country.</p>
+  <div class="chart" id="share-chart"></div>
+  <p class="note">A paper co-signed by two countries counts for both, so shares do not add up to 100%. Sudden steps (China 2009–2015, the United States 2022–2023) most likely come from changes in how OpenAlex links papers to institutions rather than from real changes in output.</p>
+ </div>
+</section>
+
+<section id="partners" class="band alt">
+ <div class="wrap two">
+  <div>
+   <h2 id="p-title">The largest partnerships</h2>
+   <p class="lede">Papers co-signed by institutions of both countries in 2025, and the growth since 2014.</p>
+   <div id="pairs"></div>
+  </div>
+  <div>
+   <h2>The brokers of world science</h2>
+   <p class="lede">Brokerage in the world network: how often a country lies on the strongest path between two others (betweenness), 2025.</p>
+   <div id="brokers"></div>
+  </div>
+ </div>
+</section>
+
+<section id="forecast" class="band">
+ <div class="wrap">
+  <h2 id="f-title">Forecast 2027</h2>
+  <p class="lede" id="f-lede">A gravity model predicts every partnership two years ahead. It was tested on 2024 and 2025 before it was allowed to forecast.</p>
+  <div class="two">
+   <div>
+    <h3>Tested on years it never saw</h3>
+    <div id="eval"></div>
+    <p class="note" id="eval-note"></p>
+   </div>
+   <div>
+    <h3>Fastest-growing large partnerships</h3>
+    <div id="fast"></div>
+    <p class="note">Bars: papers in 2025 and forecast for 2027, with the 80% interval of the backtest.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="futures" class="band alt">
+ <div class="wrap">
+  <h2>Who will they write with next?</h2>
+  <p class="lede">Type any researcher indexed by OpenAlex. The tool reads their papers and those of their closest co-authors, checks how well it would have predicted the last four years, then names the most likely new collaborators.</p>
+  <form id="q-form" class="search" role="search">
+   <label for="q" class="sr">Researcher name</label>
+   <input id="q" name="q" type="search" placeholder="Researcher name, e.g. Jure Leskovec" autocomplete="off">
+   <button type="submit">Search</button>
+  </form>
+  <div id="q-status" class="status" aria-live="polite"></div>
+  <div id="q-results"></div>
+  <div id="examples" class="chips"></div>
+  <div id="futures-out"></div>
+ </div>
+</section>
+
+<section id="method" class="band">
+ <div class="wrap two">
+  <div>
+   <h2>Method</h2>
+   <ul class="plain" id="method-list">
+    <li><b>Data.</b> OpenAlex counts on its own servers (group_by): one request gives the number of papers of every country for one year, or of every partner of one country. 26 years of output for about 200 countries, and the co-authorship of the 40 largest producers with every country, 2014–2025.</li>
+    <li><b>Check.</b> The co-authorship of two countries is counted twice, once from each side. The two counts must agree.</li>
+    <li><b>Forecast.</b> Poisson gravity model: the future flow between two countries grows with their past ties and the size of both. Trained on target years 2018–2023, tested out of time on 2024 and 2025 against three simple baselines, then refit to forecast 2027. 2026 is left out because it is still being indexed.</li>
+    <li><b>Researchers.</b> Time-decayed Adamic-Adar: shared co-authors count more when the shared papers are recent. In the project's main study it found 3 of the top 10 new collaborations of 2026 from data up to 2025.</li>
+    <li><b>Provenance.</b> Every record is covered by a Merkle tree (RFC 6962); the roots are stored in the database and in MANIFEST.json.</li>
+   </ul>
+  </div>
+  <div>
+   <h2>Limits</h2>
+   <ul class="plain">
+    <li>OpenAlex assigns a country to an institution; papers without an institution are not counted, and coverage differs between countries and fields.</li>
+    <li>Pairs of two countries outside the 40 largest are not in the network.</li>
+    <li>The researcher tool reads at most 200 recent papers per person and 25 co-authors, and can confuse two people with the same name.</li>
+    <li>Rankings are not probabilities.</li>
+   </ul>
+   <p class="note" id="prov"></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">ScholarScope © 2026 Lokmane AMARI · Apache License 2.0 · Data: OpenAlex (CC0), country outlines: Natural Earth via world-atlas.</div></footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script src="data/world.js?v=4.2"></script>
+<script src="data/world-110m.js"></script>
+<script src="data/examples.js?v=4.2"></script>
+<script src="engine.js?v=4.2"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script src="app.js?v=4.2"></script>
+</body>
+</html>
