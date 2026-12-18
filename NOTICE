@@ -1,0 +1,29 @@
+ScholarScope
+Copyright 2026 Lokmane AMARI
+
+This product is the original work of Lokmane AMARI.
+It is licensed under the Apache License, Version 2.0 (see LICENSE).
+Any redistribution or derivative work must keep this NOTICE file, the
+copyright notice and the license, and must state the changes made.
+
+-------------------------------------------------------------------------
+Third-party data and assets included in this repository
+-------------------------------------------------------------------------
+
+* Bibliographic data (data/, lab/data/, world/data/cache.json, world.json):
+  retrieved from OpenAlex (https://openalex.org), released under CC0 1.0.
+
+* world/data/countries.json: country names, ISO codes, regions and centroids
+  derived from "world-countries" by Mohammed Le Doze
+  (https://github.com/mledoze/countries), Open Database License (ODbL) 1.0.
+  This derived database is made available under the ODbL 1.0.
+
+* world/data/world-110m.json and webapp/data/world-110m.js: country outlines
+  from "world-atlas" by Mike Bostock (ISC License), built from Natural Earth
+  (public domain).
+
+* report/fonts/: Hanken Grotesk, Copyright 2021 The Hanken Grotesk Project
+  Authors, SIL Open Font License 1.1 (see report/fonts/OFL.txt).
+
+Loaded at run time from public CDNs and not redistributed here:
+  D3 (ISC License), TopoJSON client (ISC License), Google Fonts.

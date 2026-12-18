@@ -1,0 +1,10 @@
+# Normalise line endings so that generated files compare equal on every OS
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.ttf binary
+# Generated data: hide from diffs and language statistics
+sql/02_data.sql linguist-generated=true
+sql/06_world_data.sql linguist-generated=true
+webapp/data/*.js linguist-generated=true
+dashboard/data.js linguist-generated=true
