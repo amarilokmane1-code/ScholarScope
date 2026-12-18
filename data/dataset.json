@@ -1,0 +1,3740 @@
+{
+ "authors": {
+  "A5081965427": "Vincenzo Moscato",
+  "A5067863367": "Antonio Picariello",
+  "A5080190737": "Giancarlo Sperlí",
+  "A5038118094": "Valerio La Gatta",
+  "A5022700280": "Marco Postiglione",
+  "A5069541151": "Antonio Galli",
+  "A5160762628": "Mirko Pennone",
+  "A5085557669": "Xin Su",
+  "A5002662575": "Christian Esposito",
+  "A5101410165": "Chang Choi",
+  "A5055247959": "Aniello De Santo",
+  "A5031057407": "Michela Gravina",
+  "A5006992434": "Luigi De Simone",
+  "A5054807515": "Enzo Caputo",
+  "A5064715170": "Marcello Cinque",
+  "A5002197803": "Stefano Russo",
+  "A5059969925": "Guido Cesaro",
+  "A5109598703": "Giuseppe Giannini",
+  "A5005904043": "Elio Masciari",
+  "A5002361643": "E. Fiore",
+  "A5057490206": "Antonino Ferraro",
+  "A5014462067": "Alessandro Barducci",
+  "A5078547791": "Simone Iannaccone",
+  "A5088764695": "Sergio Zavota",
+  "A5048785270": "Mosè Gallo",
+  "A5056262036": "Flora Amato",
+  "A5042577438": "Giovanni Cozzolino",
+  "A5053762772": "Francesco Moscato",
+  "A5028476189": "Marco Savino Piscitelli",
+  "A5024357919": "Alfonso Capozzoli",
+  "A5093789996": "Biagio Grasso",
+  "A5007964745": "Fatos Xhafa",
+  "A5047827615": "Fabio Mercorio",
+  "A5039716498": "Mario Mezzanzanica",
+  "A5091912819": "Alberto Petrillo",
+  "A5072166793": "Stefania Santini",
+  "A5059749011": "Biagio Scarciello",
+  "A5046521217": "Tanmoy Chakraborty",
+  "A5010727123": "Sushil Jajodia",
+  "A5053223081": "Jonathan I. Katz",
+  "A5038645035": "Venkatramanan Siva Subrahmanian",
+  "A5080549266": "Qian Han",
+  "A5039727555": "Cristian Molinaro",
+  "A5008946067": "Yanhai Xiong",
+  "A5013491460": "Francesco Pascale",
+  "A5076683787": "Stefano Marrone",
+  "A5044010078": "Gabriele Piantadosi",
+  "A5090709130": "Carlo Sansone",
+  "A5040324113": "Emma Montella",
+  "A5051405884": "Maria Triassi",
+  "A5030272556": "Giovanni Improta",
+  "A5014857836": "Roberto Canonico",
+  "A5011554149": "Michele Ianni",
+  "A5048702602": "Luigi Coppolino",
+  "A5023695406": "Francesco Mercaldo",
+  "A5071110142": "Roberto Nardone",
+  "A5004599844": "Antonella Santone",
+  "A5003814916": "Aniello Castiglione",
+  "A5034412164": "Fabio Narducci",
+  "A5110706900": "Lingyu Qiu",
+  "A5004222223": "M. Tanveer",
+  "A5002497813": "Salvatore Cuomo",
+  "A5012306894": "Daniela Annunziata",
+  "A5022404875": "Fabio Giampaolo",
+  "A5016445191": "Francesco Piccialli",
+  "A5000406562": "Mattia Fonisto",
+  "A5057430077": "Marco Giacalone",
+  "A5091367151": "Giovanni Mazzeo",
+  "A5012994834": "Valentina Casola",
+  "A5052684530": "Alessandra De Benedictis",
+  "A5045567395": "Nicola Mazzocca",
+  "A5114715721": "Egidia Cirillo",
+  "A5114663190": "Alberto Moccardi",
+  "A5018712726": "Edoardo Prezioso",
+  "A5046445668": "Carlo Mazzocca",
+  "A5036232005": "Armir Bujari",
+  "A5061211606": "Valeria Mele",
+  "A5087726862": "Walter Balzano",
+  "A5013549141": "Annalisa Liccardo",
+  "A5009320879": "Roberta Matera",
+  "A5061053719": "Gianluca Neglia",
+  "A5075309288": "Francesco Bonavolontà",
+  "A5053058934": "Salvatore D’Antonio",
+  "A5053873075": "Luigi Sgaglione",
+  "A5065312400": "Nishat Hyder-Rahman",
+  "A5157766070": "Roberta Di Marino",
+  "A5009095433": "Giovanni Dioguardi",
+  "A5088676476": "Giuseppe Riccio",
+  "A5126925108": "Mariano Barone",
+  "A5133212910": "Susanna Picariello",
+  "A5115006952": "Andrea Filippo Ferraris"
+ },
+ "inst": {
+  "I71267560": [
+   "University of Naples Federico II",
+   "IT",
+   "education"
+  ],
+  "I4210152452": [
+   "Consorzio Interuniversitario Nazionale per l'Informatica",
+   "IT",
+   "facility"
+  ],
+  "I163340411": [
+   "Hohai University",
+   "CN",
+   "education"
+  ],
+  "I88830068": [
+   "Shaanxi Normal University",
+   "CN",
+   "education"
+  ],
+  "I152238500": [
+   "Chosun University",
+   "KR",
+   "education"
+  ],
+  "I223532165": [
+   "University of Utah",
+   "US",
+   "education"
+  ],
+  "I183638586": [
+   "Parthenope University of Naples",
+   "IT",
+   "education"
+  ],
+  "I177477856": [
+   "Politecnico di Torino",
+   "IT",
+   "education"
+  ],
+  "I131729948": [
+   "University of Salerno",
+   "IT",
+   "education"
+  ],
+  "I9617848": [
+   "Universitat Politècnica de Catalunya",
+   "ES",
+   "education"
+  ],
+  "I66752286": [
+   "University of Milano-Bicocca",
+   "IT",
+   "education"
+  ],
+  "I107672454": [
+   "Dartmouth College",
+   "US",
+   "education"
+  ],
+  "I45204951": [
+   "University of Calabria",
+   "IT",
+   "education"
+  ],
+  "I197809005": [
+   "University of Campania \"Luigi Vanvitelli\"",
+   "IT",
+   "education"
+  ],
+  "I129627893": [
+   "University of Molise",
+   "IT",
+   "education"
+  ],
+  "I59725666": [
+   "University of Reggio Calabria",
+   "IT",
+   "education"
+  ],
+  "I64295750": [
+   "Indian Institute of Technology Indore",
+   "IN",
+   "education"
+  ],
+  "I13469542": [
+   "Vrije Universiteit Brussel",
+   "BE",
+   "education"
+  ],
+  "I9360294": [
+   "University of Bologna",
+   "IT",
+   "education"
+  ],
+  "I111979921": [
+   "Northwestern University",
+   "US",
+   "education"
+  ]
+ },
+ "src": {
+  "S13144211": [
+   "Expert Systems with Applications",
+   "journal",
+   "0957-4174",
+   "Elsevier BV"
+  ],
+  "S2491400915": [
+   "IEEE Transactions on Big Data",
+   "journal",
+   "2332-7790",
+   "IEEE Computer Society"
+  ],
+  "S12529635": [
+   "Computers & Security",
+   "journal",
+   "0167-4048",
+   "Elsevier BV"
+  ],
+  "S4210175523": [
+   "IEEE Transactions on Neural Networks and Learning Systems",
+   "journal",
+   "2162-237X",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S114241109": [
+   "IEEE Intelligent Systems",
+   "journal",
+   "1541-1672",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S184777250": [
+   "IEEE Transactions on Industrial Informatics",
+   "journal",
+   "1551-3203",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S157670870": [
+   "IEEE Transactions on Computers",
+   "journal",
+   "0018-9340",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S36033921": [
+   "Journal of Intelligent Information Systems",
+   "journal",
+   "0925-9902",
+   "Springer Science+Business Media"
+  ],
+  "S10169007": [
+   "Knowledge-Based Systems",
+   "journal",
+   "0950-7051",
+   "Elsevier BV"
+  ],
+  "S122814990": [
+   "Artificial Intelligence Review",
+   "journal",
+   "0269-2821",
+   "Springer Science+Business Media"
+  ],
+  "S144472306": [
+   "Journal of Manufacturing Technology Management",
+   "journal",
+   "1741-038X",
+   "Emerald Publishing Limited"
+  ],
+  "S900972176": [
+   "Engineering Applications of Artificial Intelligence",
+   "journal",
+   "0952-1976",
+   "Elsevier BV"
+  ],
+  "S186357190": [
+   "Future Generation Computer Systems",
+   "journal",
+   "0167-739X",
+   "Elsevier BV"
+  ],
+  "S4210209078": [
+   "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "journal",
+   "2168-2216",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S7560371": [
+   "Information Fusion",
+   "journal",
+   "1566-2535",
+   "Elsevier BV"
+  ],
+  "S2492086750": [
+   "ACM Transactions on Intelligent Systems and Technology",
+   "journal",
+   "2157-6904",
+   "Association for Computing Machinery"
+  ],
+  "S2496326734": [
+   "IEEE Transactions on Emerging Topics in Computing",
+   "journal",
+   "2168-6750",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S60779006": [
+   "Computers in Industry",
+   "journal",
+   "0166-3615",
+   "Elsevier BV"
+  ],
+  "S133795288": [
+   "IEEE Transactions on Dependable and Secure Computing",
+   "journal",
+   "1545-5971",
+   "IEEE Computer Society"
+  ],
+  "S151820558": [
+   "Pattern Recognition Letters",
+   "journal",
+   "0167-8655",
+   "Elsevier BV"
+  ],
+  "S4210219776": [
+   "Information",
+   "journal",
+   "2078-2489",
+   "Multidisciplinary Digital Publishing Institute"
+  ],
+  "S4306463409": [
+   "IGI Global eBooks",
+   "ebook platform",
+   null,
+   "IGI Global"
+  ],
+  "S4210204615": [
+   "CEUR Workshop Proceedings",
+   "conference",
+   "1613-0073",
+   "German Informatics Society"
+  ],
+  "S193006928": [
+   "Information Systems",
+   "journal",
+   "0306-4379",
+   "Elsevier BV"
+  ],
+  "S15239247": [
+   "International Journal of Environmental Research and Public Health",
+   "journal",
+   "1660-4601",
+   "Multidisciplinary Digital Publishing Institute"
+  ],
+  "S144771191": [
+   "IEEE Transactions on Intelligent Transportation Systems",
+   "journal",
+   "1524-9050",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S157146593": [
+   "Journal of Parallel and Distributed Computing",
+   "journal",
+   "0743-7315",
+   "Elsevier BV"
+  ],
+  "S45693802": [
+   "Neurocomputing",
+   "journal",
+   "0925-2312",
+   "Elsevier BV"
+  ],
+  "S19610489": [
+   "ACM Transactions on Multimedia Computing Communications and Applications",
+   "journal",
+   "1551-6857",
+   "Association for Computing Machinery"
+  ],
+  "S2480266640": [
+   "IEEE Internet of Things Journal",
+   "journal",
+   "2327-4662",
+   "Institute of Electrical and Electronics Engineers"
+  ],
+  "S4210205812": [
+   "Applied Sciences",
+   "journal",
+   "2076-3417",
+   "Multidisciplinary Digital Publishing Institute"
+  ],
+  "S204030396": [
+   "Computers in Human Behavior",
+   "journal",
+   "0747-5632",
+   "Elsevier BV"
+  ],
+  "S101949793": [
+   "Sensors",
+   "journal",
+   "1424-8220",
+   "Multidisciplinary Digital Publishing Institute"
+  ],
+  "S2764792111": [
+   "European journal of law and technology",
+   "journal",
+   "2042-115X",
+   null
+  ],
+  "S4210201731": [
+   "Frontiers in artificial intelligence and applications",
+   "book series",
+   "0922-6389",
+   "IOS Press"
+  ],
+  "S4306402573": [
+   "VUBIR (Vrije Universiteit Brussel)",
+   "repository",
+   null,
+   "Vrije Universiteit Brussel"
+  ]
+ },
+ "works": {
+  "W3083961251": [
+   "A benchmark of machine learning approaches for credit score prediction",
+   "2020-09-09",
+   "article",
+   "10.1016/j.eswa.2020.113986",
+   373,
+   "S13144211",
+   "Financial Distress and Bankruptcy Prediction",
+   "Business, Management and Accounting",
+   "credit risk assessment|peer-to-peer lending|loan repayment prediction",
+   [
+    [
+     "A5081965427",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3093509097": [
+   "An Epidemiological Neural Network Exploiting Dynamic Graph Structured Data Applied to the COVID-19 Outbreak",
+   "2020-10-21",
+   "article",
+   "10.1109/tbdata.2020.3032755",
+   162,
+   "S2491400915",
+   "COVID-19 epidemiological studies",
+   "Mathematics",
+   "COVID-19 pandemic|epidemic modeling|SIR model",
+   [
+    [
+     "A5038118094",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5022700280",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4393970627": [
+   "Explainability in AI-based behavioral malware detection systems",
+   "2024-04-05",
+   "article",
+   "10.1016/j.cose.2024.103842",
+   158,
+   "S12529635",
+   "Advanced Malware Detection Techniques",
+   "Computer Science",
+   "explainable AI|API call sequences|SHAP",
+   [
+    [
+     "A5069541151",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5038118094",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5022700280",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4211075818": [
+   "Music Recommendation via Hypergraph Embedding",
+   "2022-02-10",
+   "article",
+   "10.1109/tnnls.2022.3146968",
+   147,
+   "S4210175523",
+   "Recommender Systems and Techniques",
+   "Computer Science",
+   "music recommendation|hypergraph embedding|song recommendation",
+   [
+    [
+     "A5038118094",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5160762628",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5022700280",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I4210152452"
+    ]
+   ]
+  ],
+  "W3089046133": [
+   "An Emotional Recommender System for Music",
+   "2020-09-23",
+   "article",
+   "10.1109/mis.2020.3026000",
+   133,
+   "S114241109",
+   "Recommender Systems and Techniques",
+   "Computer Science",
+   "music recommendation|user personality|mood recognition",
+   [
+    [
+     "A5081965427",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2931508175": [
+   "An Edge Intelligence Empowered Recommender System Enabling Cultural Heritage Applications",
+   "2019-03-28",
+   "article",
+   "10.1109/tii.2019.2908056",
+   119,
+   "S184777250",
+   "Recommender Systems and Techniques",
+   "Computer Science",
+   "recommender systems|edge AI|cultural heritage",
+   [
+    [
+     "A5085557669",
+     "f",
+     "I163340411"
+    ],
+    [
+     "A5080190737",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5002662575",
+     "m",
+     "I88830068"
+    ],
+    [
+     "A5101410165",
+     "l",
+     "I152238500"
+    ]
+   ]
+  ],
+  "W3107370826": [
+   "Deep Learning for HDD Health Assessment: An Application Based on LSTM",
+   "2020-12-02",
+   "article",
+   "10.1109/tc.2020.3042053",
+   109,
+   "S157670870",
+   "Reliability and Maintenance Optimization",
+   "Engineering",
+   "hard disk drive failure prediction|remaining useful life prediction|SMART attributes",
+   [
+    [
+     "A5055247959",
+     "f",
+     "I223532165"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5031057407",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4323664850": [
+   "LSTM-based failure prediction for railway rolling stock equipment",
+   "2023-03-09",
+   "article",
+   "10.1016/j.eswa.2023.119767",
+   98,
+   "S13144211",
+   "Reliability and Maintenance Optimization",
+   "Engineering",
+   "failure prediction|railway rolling stock|predictive maintenance",
+   [
+    [
+     "A5006992434",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5054807515",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5064715170",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5002197803",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5059969925",
+     "m",
+     null
+    ],
+    [
+     "A5109598703",
+     "l",
+     null
+    ]
+   ]
+  ],
+  "W4220979987": [
+   "A comprehensive Benchmark for fake news detection",
+   "2022-03-21",
+   "article",
+   "10.1007/s10844-021-00646-9",
+   92,
+   "S36033921",
+   "Misinformation and Its Impacts",
+   "Social Sciences",
+   "fake news detection|benchmark|social media",
+   [
+    [
+     "A5069541151",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5005904043",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3158827677": [
+   "A survey about community detection over On-line Social and Heterogeneous Information Networks",
+   "2021-05-03",
+   "article",
+   "10.1016/j.knosys.2021.107112",
+   87,
+   "S10169007",
+   "Complex Network Analysis Techniques",
+   "Physics and Astronomy",
+   "community detection|social networking sites|heterogeneous graphs",
+   [
+    [
+     "A5081965427",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4289526978": [
+   "An anomalous sound detection methodology for predictive maintenance",
+   "2022-08-02",
+   "article",
+   "10.1016/j.eswa.2022.118324",
+   67,
+   "S13144211",
+   "Machine Fault Diagnosis Techniques",
+   "Engineering",
+   "anomalous sound detection|predictive maintenance|industrial machinery",
+   [
+    [
+     "A5002361643",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5057490206",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4311273559": [
+   "Evaluating eXplainable artificial intelligence tools for hard disk drive predictive maintenance",
+   "2022-12-13",
+   "article",
+   "10.1007/s10462-022-10354-7",
+   66,
+   "S122814990",
+   "Explainable Artificial Intelligence (XAI)",
+   "Computer Science",
+   "explainable AI|hard disk drives|predictive maintenance",
+   [
+    [
+     "A5057490206",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I4210152452"
+    ]
+   ]
+  ],
+  "W3184141547": [
+   "A deep learning approach for semi-supervised community detection in Online Social Networks",
+   "2021-07-28",
+   "article",
+   "10.1016/j.knosys.2021.107345",
+   64,
+   "S10169007",
+   "Complex Network Analysis Techniques",
+   "Physics and Astronomy",
+   "community detection|semi-supervised learning|social networking sites",
+   [
+    [
+     "A5055247959",
+     "f",
+     "I223532165"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4291158197": [
+   "An end-to-end framework for information extraction from Italian resumes",
+   "2022-08-12",
+   "article",
+   "10.1016/j.eswa.2022.118487",
+   61,
+   "S13144211",
+   "AI and HR Technologies",
+   "Business, Management and Accounting",
+   "end-to-end framework|document segmentation|named entity recognition",
+   [
+    [
+     "A5014462067",
+     "f",
+     null
+    ],
+    [
+     "A5078547791",
+     "m",
+     null
+    ],
+    [
+     "A5038118094",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5088764695",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4320523702": [
+   "A deep attention based approach for predictive maintenance applications in IoT scenarios",
+   "2023-02-07",
+   "article",
+   "10.1108/jmtm-02-2022-0093",
+   59,
+   "S144472306",
+   "Machine Fault Diagnosis Techniques",
+   "Engineering",
+   "predictive maintenance|multi-head attention|remaining useful life prediction",
+   [
+    [
+     "A5057490206",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5048785270",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2969678039": [
+   "Community detection based on Game Theory",
+   "2019-08-20",
+   "article",
+   "10.1016/j.engappai.2019.08.003",
+   57,
+   "S900972176",
+   "Complex Network Analysis Techniques",
+   "Physics and Astronomy",
+   "community detection|game theory|social networking sites",
+   [
+    [
+     "A5081965427",
+     "f",
+     "I4210152452"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I4210152452"
+    ]
+   ]
+  ],
+  "W2925159895": [
+   "Analyse digital forensic evidences through a semantic-based methodology and NLP techniques",
+   "2019-03-19",
+   "article",
+   "10.1016/j.future.2019.02.040",
+   55,
+   "S186357190",
+   "Digital and Cyber Forensics",
+   "Computer Science",
+   "digital forensics|forensic evidence|natural language processing",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "l",
+     "I183638586"
+    ]
+   ]
+  ],
+  "W3153102376": [
+   "CASTLE: Cluster-aided space transformation for local explanations",
+   "2021-04-20",
+   "article",
+   "10.1016/j.eswa.2021.115045",
+   53,
+   "S13144211",
+   "Explainable Artificial Intelligence (XAI)",
+   "Computer Science",
+   "explainable AI|local explanations|model-agnostic explanation",
+   [
+    [
+     "A5038118094",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5022700280",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4290791568": [
+   "Evaluating time series encoding techniques for Predictive Maintenance",
+   "2022-08-09",
+   "article",
+   "10.1016/j.eswa.2022.118435",
+   51,
+   "S13144211",
+   "Machine Fault Diagnosis Techniques",
+   "Engineering",
+   "predictive maintenance|time series encoding|convolutional neural networks",
+   [
+    [
+     "A5055247959",
+     "f",
+     "I223532165"
+    ],
+    [
+     "A5057490206",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5069541151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4281961246": [
+   "Bridging the gap between complexity and interpretability of a data analytics-based process for benchmarking energy performance of buildings",
+   "2022-06-03",
+   "article",
+   "10.1016/j.eswa.2022.117649",
+   50,
+   "S13144211",
+   "Explainable Artificial Intelligence (XAI)",
+   "Computer Science",
+   "explainable AI|energy performance certificates|flats",
+   [
+    [
+     "A5069541151",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5028476189",
+     "m",
+     "I177477856"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5024357919",
+     "l",
+     "I177477856"
+    ]
+   ]
+  ],
+  "W3121280449": [
+   "Trustworthiness Assessment of Users in Social Reviewing Systems",
+   "2021-01-20",
+   "article",
+   "10.1109/tsmc.2020.3049082",
+   49,
+   "S4210209078",
+   "Access Control and Trust",
+   "Computer Science",
+   "user credibility|trust management|reputation systems",
+   [
+    [
+     "A5002662575",
+     "f",
+     "I131729948"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4391234293": [
+   "KERMIT: Knowledge-EmpoweRed Model In harmful meme deTection",
+   "2024-01-25",
+   "article",
+   "10.1016/j.inffus.2024.102269",
+   48,
+   "S7560371",
+   "Hate Speech and Cyberbullying Detection",
+   "Computer Science",
+   "internet memes|external knowledge integration|ConceptNet",
+   [
+    [
+     "A5093789996",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5038118094",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3128350048": [
+   "A Model for Verification and Validation of Law Compliance of Smart Contracts in IoT Environment",
+   "2021-02-09",
+   "article",
+   "10.1109/tii.2021.3057595",
+   46,
+   "S184777250",
+   "Blockchain Technology Applications and Security",
+   "Computer Science",
+   "smart contracts|legal compliance|verification and validation",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I4210152452"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5053762772",
+     "m",
+     "I131729948"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5007964745",
+     "l",
+     "I9617848"
+    ]
+   ]
+  ],
+  "W4384697538": [
+   "Few-shot Named Entity Recognition: Definition, Taxonomy and Research Directions",
+   "2023-10-09",
+   "article",
+   "10.1145/3609483",
+   42,
+   "S2492086750",
+   "Topic Modeling",
+   "Computer Science",
+   "few-shot learning|named entity recognition|data-centric approach",
+   [
+    [
+     "A5081965427",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5022700280",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2989847331": [
+   "DICO: A Graph-DB Framework for Community Detection on Big Scholarly Data",
+   "2019-11-22",
+   "article",
+   "10.1109/tetc.2019.2952765",
+   41,
+   "S2496326734",
+   "Complex Network Analysis Techniques",
+   "Physics and Astronomy",
+   "community detection|co-authorship networks|graph databases",
+   [
+    [
+     "A5047827615",
+     "f",
+     "I66752286"
+    ],
+    [
+     "A5039716498",
+     "m",
+     "I66752286"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2995545336": [
+   "Model-based vehicular prognostics framework using Big Data architecture",
+   "2019-12-19",
+   "article",
+   "10.1016/j.compind.2019.103177",
+   58,
+   "S60779006",
+   "Reliability and Maintenance Optimization",
+   "Engineering",
+   "integrated vehicle health management|remaining useful life prediction|big data architecture",
+   [
+    [
+     "A5091912819",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5072166793",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5059749011",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2912342920": [
+   "A Fake Online Repository Generation Engine for Cyber Deception",
+   "2019-02-12",
+   "article",
+   "10.1109/tdsc.2019.2898661",
+   56,
+   "S133795288",
+   "Information and Cyber Security",
+   "Computer Science",
+   "cyber deception|multilayer networks|NP-completeness",
+   [
+    [
+     "A5046521217",
+     "f",
+     null
+    ],
+    [
+     "A5010727123",
+     "m",
+     null
+    ],
+    [
+     "A5053223081",
+     "m",
+     null
+    ],
+    [
+     "A5067863367",
+     "m",
+     null
+    ],
+    [
+     "A5080190737",
+     "m",
+     null
+    ],
+    [
+     "A5038645035",
+     "l",
+     null
+    ]
+   ]
+  ],
+  "W3131289595": [
+   "Generating Fake Documents Using Probabilistic Logic Graphs",
+   "2021-02-12",
+   "article",
+   "10.1109/tdsc.2021.3058994",
+   51,
+   "S133795288",
+   "Information and Cyber Security",
+   "Computer Science",
+   "intellectual property theft|network compromise|deception",
+   [
+    [
+     "A5080549266",
+     "f",
+     "I107672454"
+    ],
+    [
+     "A5039727555",
+     "m",
+     "I45204951"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5038645035",
+     "m",
+     "I107672454"
+    ],
+    [
+     "A5008946067",
+     "l",
+     "I107672454"
+    ]
+   ]
+  ],
+  "W2999395117": [
+   "An agent-based approach for recommending cultural tours",
+   "2020-01-13",
+   "article",
+   "10.1016/j.patrec.2020.01.005",
+   35,
+   "S151820558",
+   "Recommender Systems and Techniques",
+   "Computer Science",
+   "multi-agent planning|cultural heritage|state space exploration",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "m",
+     "I197809005"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5013491460",
+     "m",
+     "I131729948"
+    ],
+    [
+     "A5067863367",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2901513145": [
+   "HOLMeS: eHealth in the Big Data and Deep Learning Era",
+   "2019-01-22",
+   "article",
+   "10.3390/info10020034",
+   29,
+   "S4210219776",
+   "Artificial Intelligence in Healthcare",
+   "Health Professions",
+   "e-health|Holmes|chatbots",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5076683787",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5044010078",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5090709130",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4231170314": [
+   "A Social Media Recommender System",
+   "2021-01-01",
+   "book-chapter",
+   "10.4018/978-1-7998-9020-1.ch028",
+   0,
+   "S4306463409",
+   "Recommender Systems and Techniques",
+   "Computer Science",
+   "social media recommendation|recommender systems|social networking sites",
+   [
+    [
+     "A5080190737",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5056262036",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5047827615",
+     "m",
+     "I66752286"
+    ],
+    [
+     "A5039716498",
+     "m",
+     "I66752286"
+    ],
+    [
+     "A5081965427",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5067863367",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3081775773": [
+   "Privacy-aware design for E-Health Information Systems",
+   "2020-01-01",
+   "article",
+   null,
+   0,
+   "S4210204615",
+   "Model-Driven Software Engineering Techniques",
+   "Computer Science",
+   "model-driven engineering|model-based verification|automatic code generation",
+   [
+    [
+     "A5056262036",
+     "f",
+     null
+    ],
+    [
+     "A5042577438",
+     "m",
+     null
+    ],
+    [
+     "A5053762772",
+     "m",
+     null
+    ],
+    [
+     "A5081965427",
+     "m",
+     null
+    ],
+    [
+     "A5067863367",
+     "m",
+     null
+    ],
+    [
+     "A5080190737",
+     "l",
+     null
+    ]
+   ]
+  ],
+  "W4200468156": [
+   "Legal Information Retrieval systems: State-of-the-art and open issues",
+   "2021-12-06",
+   "article",
+   "10.1016/j.is.2021.101967",
+   167,
+   "S193006928",
+   "Artificial Intelligence in Law",
+   "Social Sciences",
+   "legal information retrieval|natural language processing|machine learning",
+   [
+    [
+     "A5090709130",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3169175990": [
+   "A cultural heritage framework using a Deep Learning based Chatbot for supporting tourist journey",
+   "2021-06-05",
+   "article",
+   "10.1016/j.eswa.2021.115277",
+   128,
+   "S13144211",
+   "AI in Service Interactions",
+   "Business, Management and Accounting",
+   "cultural heritage|chatbots|sequence-to-sequence models",
+   [
+    [
+     "A5080190737",
+     "f",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4214688667": [
+   "Predictive Analysis of Healthcare-Associated Blood Stream Infections in the Neonatal Intensive Care Unit Using Artificial Intelligence: A Single Center Study",
+   "2022-02-22",
+   "article",
+   "10.3390/ijerph19052498",
+   86,
+   "S15239247",
+   "Neonatal and Maternal Infections",
+   "Medicine",
+   "neonatal intensive care|neonatal infection|infection risk prediction",
+   [
+    [
+     "A5040324113",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5057490206",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5051405884",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5072166793",
+     "m",
+     "I4210152452"
+    ],
+    [
+     "A5030272556",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4387566431": [
+   "Industrial cyber-physical systems protection: A methodological review",
+   "2023-10-12",
+   "article",
+   "10.1016/j.cose.2023.103531",
+   77,
+   "S12529635",
+   "Smart Grid Security and Resilience",
+   "Engineering",
+   "industrial cyber-physical systems|industrial control systems|ICS security",
+   [
+    [
+     "A5014857836",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3098304440": [
+   "A survey of Big Data dimensions vs Social Networks analysis",
+   "2020-11-09",
+   "article",
+   "10.1007/s10844-020-00629-2",
+   73,
+   "S36033921",
+   "Big Data Technologies and Applications",
+   "Decision Sciences",
+   "social networks|big data|user-generated data",
+   [
+    [
+     "A5011554149",
+     "f",
+     "I45204951"
+    ],
+    [
+     "A5005904043",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3122474235": [
+   "CAN-Bus Attack Detection With Deep Learning",
+   "2021-01-15",
+   "article",
+   "10.1109/tits.2020.3046974",
+   104,
+   "S144771191",
+   "Network Security and Intrusion Detection",
+   "Computer Science",
+   "CAN bus|attack detection|automotive cybersecurity",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5048702602",
+     "m",
+     "I183638586"
+    ],
+    [
+     "A5023695406",
+     "m",
+     "I129627893"
+    ],
+    [
+     "A5053762772",
+     "m",
+     "I131729948"
+    ],
+    [
+     "A5071110142",
+     "m",
+     "I59725666"
+    ],
+    [
+     "A5004599844",
+     "l",
+     "I129627893"
+    ]
+   ]
+  ],
+  "W3000100729": [
+   "A semantic-based methodology for digital forensics analysis",
+   "2020-01-08",
+   "article",
+   "10.1016/j.jpdc.2019.12.017",
+   60,
+   "S157146593",
+   "Digital and Cyber Forensics",
+   "Computer Science",
+   "digital forensics|evidence retrieval|reasoning",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5003814916",
+     "m",
+     "I183638586"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5034412164",
+     "l",
+     "I183638586"
+    ]
+   ]
+  ],
+  "W4416456937": [
+   "Towards one-shot federated learning: Advances, challenges, and future directions",
+   "2025-11-18",
+   "article",
+   "10.1016/j.neucom.2025.132088",
+   33,
+   "S45693802",
+   "Privacy-Preserving Technologies in Data",
+   "Computer Science",
+   "one-shot federated learning|resource-constrained devices|non-IID data",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5110706900",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5004222223",
+     "m",
+     "I64295750"
+    ],
+    [
+     "A5002497813",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5012306894",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5022404875",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5016445191",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4378528207": [
+   "An Intelligent Conversational Agent for the Legal Domain",
+   "2023-05-27",
+   "article",
+   "10.3390/info14060307",
+   31,
+   "S4210219776",
+   "Artificial Intelligence in Law",
+   "Social Sciences",
+   "chatbots|legal advice|semantic search",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5000406562",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5057430077",
+     "m",
+     "I13469542"
+    ],
+    [
+     "A5090709130",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3125187123": [
+   "Enhancing random forest classification with NLP in DAMEH: A system for DAta Management in eHealth Domain",
+   "2021-01-26",
+   "article",
+   "10.1016/j.neucom.2020.08.091",
+   31,
+   "S45693802",
+   "Artificial Intelligence in Healthcare",
+   "Health Professions",
+   "random forest classification|natural language processing|medical records",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5048702602",
+     "m",
+     "I183638586"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5091367151",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "m",
+     "I131729948"
+    ],
+    [
+     "A5071110142",
+     "l",
+     "I59725666"
+    ]
+   ]
+  ],
+  "W3162307706": [
+   "A Security and Privacy Validation Methodology for e-Health Systems",
+   "2021-05-18",
+   "article",
+   "10.1145/3412373",
+   22,
+   "S19610489",
+   "Access Control and Trust",
+   "Computer Science",
+   "e-health security|clinical workflow|formal modeling",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5012994834",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5052684530",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5045567395",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "l",
+     "I197809005"
+    ]
+   ]
+  ],
+  "W2994633153": [
+   "Exploiting Workflow Languages and Semantics for Validation of Security Policies in IoT Composite Services",
+   "2019-12-17",
+   "article",
+   "10.1109/jiot.2019.2960316",
+   22,
+   "S2480266640",
+   "IoT and Edge/Fog Computing",
+   "Computer Science",
+   "Internet of Things|composite services|workflow languages",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5012994834",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5052684530",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "l",
+     "I197809005"
+    ]
+   ]
+  ],
+  "W4404534687": [
+   "Detecting Adversarial Attacks in IoT-Enabled Predictive Maintenance with Time-Series Data Augmentation",
+   "2024-11-20",
+   "article",
+   "10.3390/info15110740",
+   18,
+   "S4210219776",
+   "Adversarial Robustness in Machine Learning",
+   "Computer Science",
+   "adversarial attack detection|time series data augmentation|generative adversarial networks",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5114715721",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5000406562",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5114663190",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3207822236": [
+   "Machine Learning Insights for Behavioral Data Analysis Supporting the Autonomous Vehicles Scenario",
+   "2021-10-10",
+   "article",
+   "10.1109/jiot.2021.3118834",
+   18,
+   "S2480266640",
+   "Internet of Things and AI",
+   "Computer Science",
+   "autonomous vehicles|vehicular Internet of Things|unsupervised learning",
+   [
+    [
+     "A5018712726",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5022404875",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5046445668",
+     "m",
+     "I9360294"
+    ],
+    [
+     "A5036232005",
+     "m",
+     "I9360294"
+    ],
+    [
+     "A5061211606",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5056262036",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4213428380": [
+   "Design of a Wearable Healthcare Emergency Detection Device for Elder Persons",
+   "2022-02-23",
+   "article",
+   "10.3390/app12052345",
+   17,
+   "S4210205812",
+   "Context-Aware Activity Recognition Systems",
+   "Computer Science",
+   "wearable sensors|fall detection|elderly care",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5087726862",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5042577438",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W2947255818": [
+   "A Hypergraph Data Model for Expert-Finding in Multimedia Social Networks",
+   "2019-05-28",
+   "article",
+   "10.3390/info10060183",
+   15,
+   "S4210219776",
+   "Expert finding and Q&A systems",
+   "Computer Science",
+   "expert finding|multimedia social networks|user ranking",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5042577438",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5080190737",
+     "l",
+     "I4210152452"
+    ]
+   ]
+  ],
+  "W2922191626": [
+   "Generation of game contents by social media analysis and MAS planning",
+   "2019-03-03",
+   "article",
+   "10.1016/j.chb.2019.02.030",
+   8,
+   "S204030396",
+   "Artificial Intelligence in Games",
+   "Computer Science",
+   "procedural content generation|game content generation|social media analytics",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "m",
+     "I197809005"
+    ],
+    [
+     "A5007964745",
+     "l",
+     "I9617848"
+    ]
+   ]
+  ],
+  "W4413117219": [
+   "An AI-Driven Multimodal Monitoring System for Early Mastitis Indicators in Italian Mediterranean Buffalo",
+   "2025-08-07",
+   "article",
+   "10.3390/s25154865",
+   7,
+   "S101949793",
+   "Milk Quality and Mastitis in Dairy Cows",
+   "Agricultural and Biological Sciences",
+   "subclinical mastitis|buffalo|infrared thermography",
+   [
+    [
+     "A5000406562",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5056262036",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5013549141",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5009320879",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5061053719",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5075309288",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W3003084930": [
+   "An abstract reasoning architecture for privacy policies monitoring",
+   "2020-01-17",
+   "article",
+   "10.1016/j.future.2020.01.019",
+   7,
+   "S186357190",
+   "Access Control and Trust",
+   "Computer Science",
+   "abstract thinking|privacy management|privacy enforcement",
+   [
+    [
+     "A5056262036",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5048702602",
+     "m",
+     "I183638586"
+    ],
+    [
+     "A5053058934",
+     "m",
+     "I183638586"
+    ],
+    [
+     "A5045567395",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5053762772",
+     "m",
+     "I197809005"
+    ],
+    [
+     "A5053873075",
+     "l",
+     "I183638586"
+    ]
+   ]
+  ],
+  "W7113478515": [
+   "Enhancing Access to Justice via LLMs in the Field of Asset Division: CREA2 and the Digital Journey",
+   "2025-01-01",
+   "article",
+   null,
+   3,
+   "S2764792111",
+   "Artificial Intelligence in Law",
+   "Social Sciences",
+   "access to justice|large language models|generative AI",
+   [
+    [
+     "A5057430077",
+     "f",
+     "I13469542"
+    ],
+    [
+     "A5065312400",
+     "m",
+     "I13469542"
+    ],
+    [
+     "A5000406562",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5056262036",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W4415427662": [
+   "SOLVE-Med: Specialized Orchestration for Leading Vertical Experts Across Medical Specialties",
+   "2025-10-21",
+   "book-chapter",
+   "10.3233/faia251438",
+   2,
+   "S4210201731",
+   "Artificial Intelligence in Healthcare and Education",
+   "Medicine",
+   "medical question answering|multi-agent systems|small language models",
+   [
+    [
+     "A5157766070",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5009095433",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5088676476",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5126925108",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5022700280",
+     "m",
+     "I111979921"
+    ],
+    [
+     "A5056262036",
+     "m",
+     "I71267560"
+    ],
+    [
+     "A5081965427",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ],
+  "W7152093078": [
+   "Deliverable 3.3 - Semantic Processing and ML/DL procedures. The Intelligent Interface Design - DEUCE Project",
+   "2025-11-30",
+   "article",
+   "10.5281/zenodo.19471979",
+   0,
+   "S4306402573",
+   "Artificial Intelligence in Law",
+   "Social Sciences",
+   "European payment order|European Enforcement Order|semantic processing",
+   [
+    [
+     "A5000406562",
+     "f",
+     "I71267560"
+    ],
+    [
+     "A5133212910",
+     "m",
+     "I13469542"
+    ],
+    [
+     "A5115006952",
+     "m",
+     "I13469542"
+    ],
+    [
+     "A5057430077",
+     "m",
+     "I13469542"
+    ],
+    [
+     "A5056262036",
+     "l",
+     "I71267560"
+    ]
+   ]
+  ]
+ },
+ "seed": [
+  "A5081965427",
+  "A5067863367",
+  "A5080190737",
+  "A5056262036"
+ ],
+ "researchers": {
+  "A5081965427": [
+   "Vincenzo Moscato",
+   "0000-0002-0754-7696",
+   334,
+   6267,
+   46,
+   128,
+   "I111979921"
+  ],
+  "A5067863367": [
+   "Antonio Picariello",
+   "0000-0003-4804-1007",
+   273,
+   5124,
+   40,
+   104,
+   "I71267560"
+  ],
+  "A5080190737": [
+   "Giancarlo Sperlí",
+   "0000-0003-4033-3777",
+   180,
+   4381,
+   40,
+   82,
+   "I4210152452"
+  ],
+  "A5056262036": [
+   "Flora Amato",
+   "0000-0002-5128-5558",
+   259,
+   3282,
+   36,
+   86,
+   "I71267560"
+  ]
+ },
+ "cites": [
+  [
+   "W3081775773",
+   "W2925159895"
+  ],
+  [
+   "W3131289595",
+   "W2912342920"
+  ],
+  [
+   "W3158827677",
+   "W2969678039"
+  ],
+  [
+   "W3158827677",
+   "W2989847331"
+  ],
+  [
+   "W3162307706",
+   "W2994633153"
+  ],
+  [
+   "W3169175990",
+   "W2931508175"
+  ],
+  [
+   "W3169175990",
+   "W3089046133"
+  ],
+  [
+   "W3184141547",
+   "W2969678039"
+  ],
+  [
+   "W3184141547",
+   "W2989847331"
+  ],
+  [
+   "W3184141547",
+   "W3158827677"
+  ],
+  [
+   "W4211075818",
+   "W3089046133"
+  ],
+  [
+   "W4213428380",
+   "W3000100729"
+  ],
+  [
+   "W4213428380",
+   "W3162307706"
+  ],
+  [
+   "W4290791568",
+   "W3107370826"
+  ],
+  [
+   "W4311273559",
+   "W2931508175"
+  ],
+  [
+   "W4311273559",
+   "W3107370826"
+  ],
+  [
+   "W4320523702",
+   "W2995545336"
+  ],
+  [
+   "W4320523702",
+   "W3107370826"
+  ],
+  [
+   "W4323664850",
+   "W3107370826"
+  ],
+  [
+   "W4387566431",
+   "W4289526978"
+  ]
+ ],
+ "cby": {
+  "W2901513145": [
+   [
+    2019,
+    5
+   ],
+   [
+    2020,
+    4
+   ],
+   [
+    2021,
+    7
+   ],
+   [
+    2022,
+    6
+   ],
+   [
+    2023,
+    2
+   ],
+   [
+    2024,
+    1
+   ],
+   [
+    2025,
+    2
+   ],
+   [
+    2026,
+    2
+   ]
+  ],
+  "W2912342920": [
+   [
+    2020,
+    8
+   ],
+   [
+    2021,
+    18
+   ],
+   [
+    2022,
+    5
+   ],
+   [
+    2023,
+    3
+   ],
+   [
+    2024,
+    12
+   ],
+   [
+    2025,
+    4
+   ],
+   [
+    2026,
+    6
+   ]
+  ],
+  "W2922191626": [
+   [
+    2019,
+    5
+   ],
+   [
+    2024,
+    1
+   ],
+   [
+    2025,
+    1
+   ],
+   [
+    2026,
+    1
+   ]
+  ],
+  "W2925159895": [
+   [
+    2019,
+    6
+   ],
+   [
+    2020,
+    7
+   ],
+   [
+    2021,
+    8
+   ],
+   [
+    2022,
+    10
+   ],
+   [
+    2023,
+    6
+   ],
+   [
+    2024,
+    9
+   ],
+   [
+    2025,
+    6
+   ],
+   [
+    2026,
+    3
+   ]
+  ],
+  "W2931508175": [
+   [
+    2018,
+    1
+   ],
+   [
+    2019,
+    6
+   ],
+   [
+    2020,
+    19
+   ],
+   [
+    2021,
+    19
+   ],
+   [
+    2022,
+    15
+   ],
+   [
+    2023,
+    18
+   ],
+   [
+    2024,
+    18
+   ],
+   [
+    2025,
+    13
+   ],
+   [
+    2026,
+    9
+   ]
+  ],
+  "W2947255818": [
+   [
+    2019,
+    1
+   ],
+   [
+    2020,
+    3
+   ],
+   [
+    2021,
+    1
+   ],
+   [
+    2022,
+    3
+   ],
+   [
+    2023,
+    1
+   ],
+   [
+    2024,
+    1
+   ],
+   [
+    2025,
+    2
+   ],
+   [
+    2026,
+    3
+   ]
+  ],
+  "W2969678039": [
+   [
+    2019,
+    2
+   ],
+   [
+    2020,
+    12
+   ],
+   [
+    2021,
+    13
+   ],
+   [
+    2022,
+    12
+   ],
+   [
+    2023,
+    9
+   ],
+   [
+    2024,
+    4
+   ],
+   [
+    2025,
+    5
+   ]
+  ],
+  "W2989847331": [
+   [
+    2020,
+    7
+   ],
+   [
+    2021,
+    17
+   ],
+   [
+    2022,
+    4
+   ],
+   [
+    2023,
+    12
+   ],
+   [
+    2025,
+    1
+   ]
+  ],
+  "W2994633153": [
+   [
+    2021,
+    5
+   ],
+   [
+    2022,
+    2
+   ],
+   [
+    2023,
+    2
+   ],
+   [
+    2024,
+    6
+   ],
+   [
+    2025,
+    4
+   ],
+   [
+    2026,
+    3
+   ]
+  ],
+  "W2995545336": [
+   [
+    2020,
+    5
+   ],
+   [
+    2021,
+    12
+   ],
+   [
+    2022,
+    7
+   ],
+   [
+    2023,
+    17
+   ],
+   [
+    2024,
+    7
+   ],
+   [
+    2025,
+    5
+   ],
+   [
+    2026,
+    5
+   ]
+  ],
+  "W2999395117": [
+   [
+    2020,
+    4
+   ],
+   [
+    2021,
+    13
+   ],
+   [
+    2022,
+    4
+   ],
+   [
+    2023,
+    6
+   ],
+   [
+    2024,
+    2
+   ],
+   [
+    2025,
+    3
+   ],
+   [
+    2026,
+    3
+   ]
+  ],
+  "W3000100729": [
+   [
+    2020,
+    6
+   ],
+   [
+    2021,
+    7
+   ],
+   [
+    2022,
+    9
+   ],
+   [
+    2023,
+    15
+   ],
+   [
+    2024,
+    11
+   ],
+   [
+    2025,
+    5
+   ],
+   [
+    2026,
+    7
+   ]
+  ],
+  "W3003084930": [
+   [
+    2020,
+    1
+   ],
+   [
+    2021,
+    1
+   ],
+   [
+    2022,
+    2
+   ],
+   [
+    2023,
+    1
+   ],
+   [
+    2024,
+    1
+   ],
+   [
+    2025,
+    1
+   ]
+  ],
+  "W3081775773": [],
+  "W3083961251": [
+   [
+    2020,
+    2
+   ],
+   [
+    2021,
+    13
+   ],
+   [
+    2022,
+    41
+   ],
+   [
+    2023,
+    81
+   ],
+   [
+    2024,
+    68
+   ],
+   [
+    2025,
+    82
+   ],
+   [
+    2026,
+    88
+   ]
+  ],
+  "W3089046133": [
+   [
+    2018,
+    1
+   ],
+   [
+    2020,
+    3
+   ],
+   [
+    2021,
+    28
+   ],
+   [
+    2022,
+    22
+   ],
+   [
+    2023,
+    24
+   ],
+   [
+    2024,
+    20
+   ],
+   [
+    2025,
+    22
+   ],
+   [
+    2026,
+    13
+   ]
+  ],
+  "W3093509097": [
+   [
+    2020,
+    1
+   ],
+   [
+    2021,
+    36
+   ],
+   [
+    2022,
+    30
+   ],
+   [
+    2023,
+    30
+   ],
+   [
+    2024,
+    16
+   ],
+   [
+    2025,
+    27
+   ],
+   [
+    2026,
+    22
+   ]
+  ],
+  "W3098304440": [
+   [
+    2021,
+    3
+   ],
+   [
+    2022,
+    14
+   ],
+   [
+    2023,
+    25
+   ],
+   [
+    2024,
+    17
+   ],
+   [
+    2025,
+    9
+   ],
+   [
+    2026,
+    5
+   ]
+  ],
+  "W3107370826": [
+   [
+    2021,
+    11
+   ],
+   [
+    2022,
+    25
+   ],
+   [
+    2023,
+    28
+   ],
+   [
+    2024,
+    15
+   ],
+   [
+    2025,
+    18
+   ],
+   [
+    2026,
+    12
+   ]
+  ],
+  "W3121280449": [
+   [
+    2021,
+    6
+   ],
+   [
+    2022,
+    7
+   ],
+   [
+    2023,
+    24
+   ],
+   [
+    2024,
+    7
+   ],
+   [
+    2025,
+    3
+   ],
+   [
+    2026,
+    1
+   ]
+  ],
+  "W3122474235": [
+   [
+    2021,
+    3
+   ],
+   [
+    2022,
+    9
+   ],
+   [
+    2023,
+    26
+   ],
+   [
+    2024,
+    24
+   ],
+   [
+    2025,
+    22
+   ],
+   [
+    2026,
+    20
+   ]
+  ],
+  "W3125187123": [
+   [
+    2021,
+    2
+   ],
+   [
+    2022,
+    7
+   ],
+   [
+    2023,
+    5
+   ],
+   [
+    2024,
+    6
+   ],
+   [
+    2025,
+    5
+   ],
+   [
+    2026,
+    6
+   ]
+  ],
+  "W3128350048": [
+   [
+    2021,
+    5
+   ],
+   [
+    2022,
+    5
+   ],
+   [
+    2023,
+    6
+   ],
+   [
+    2024,
+    7
+   ],
+   [
+    2025,
+    15
+   ],
+   [
+    2026,
+    8
+   ]
+  ],
+  "W3131289595": [
+   [
+    2021,
+    7
+   ],
+   [
+    2022,
+    2
+   ],
+   [
+    2023,
+    22
+   ],
+   [
+    2024,
+    11
+   ],
+   [
+    2025,
+    4
+   ],
+   [
+    2026,
+    5
+   ]
+  ],
+  "W3153102376": [
+   [
+    2021,
+    2
+   ],
+   [
+    2022,
+    5
+   ],
+   [
+    2023,
+    7
+   ],
+   [
+    2024,
+    18
+   ],
+   [
+    2025,
+    12
+   ],
+   [
+    2026,
+    9
+   ]
+  ],
+  "W3158827677": [
+   [
+    2021,
+    5
+   ],
+   [
+    2022,
+    13
+   ],
+   [
+    2023,
+    19
+   ],
+   [
+    2024,
+    32
+   ],
+   [
+    2025,
+    9
+   ],
+   [
+    2026,
+    9
+   ]
+  ],
+  "W3162307706": [
+   [
+    2021,
+    3
+   ],
+   [
+    2022,
+    3
+   ],
+   [
+    2023,
+    3
+   ],
+   [
+    2024,
+    6
+   ],
+   [
+    2025,
+    4
+   ],
+   [
+    2026,
+    3
+   ]
+  ],
+  "W3169175990": [
+   [
+    2021,
+    2
+   ],
+   [
+    2022,
+    9
+   ],
+   [
+    2023,
+    33
+   ],
+   [
+    2024,
+    33
+   ],
+   [
+    2025,
+    28
+   ],
+   [
+    2026,
+    22
+   ]
+  ],
+  "W3184141547": [
+   [
+    2022,
+    6
+   ],
+   [
+    2023,
+    14
+   ],
+   [
+    2024,
+    28
+   ],
+   [
+    2025,
+    8
+   ],
+   [
+    2026,
+    8
+   ]
+  ],
+  "W3207822236": [
+   [
+    2022,
+    2
+   ],
+   [
+    2023,
+    2
+   ],
+   [
+    2024,
+    7
+   ],
+   [
+    2025,
+    5
+   ],
+   [
+    2026,
+    2
+   ]
+  ],
+  "W4200468156": [
+   [
+    2016,
+    1
+   ],
+   [
+    2022,
+    9
+   ],
+   [
+    2023,
+    27
+   ],
+   [
+    2024,
+    43
+   ],
+   [
+    2025,
+    44
+   ],
+   [
+    2026,
+    42
+   ]
+  ],
+  "W4211075818": [
+   [
+    2022,
+    8
+   ],
+   [
+    2023,
+    43
+   ],
+   [
+    2024,
+    34
+   ],
+   [
+    2025,
+    36
+   ],
+   [
+    2026,
+    26
+   ]
+  ],
+  "W4213428380": [
+   [
+    2022,
+    2
+   ],
+   [
+    2023,
+    1
+   ],
+   [
+    2024,
+    6
+   ],
+   [
+    2025,
+    3
+   ],
+   [
+    2026,
+    5
+   ]
+  ],
+  "W4214688667": [
+   [
+    2020,
+    1
+   ],
+   [
+    2022,
+    5
+   ],
+   [
+    2023,
+    18
+   ],
+   [
+    2024,
+    37
+   ],
+   [
+    2025,
+    20
+   ],
+   [
+    2026,
+    5
+   ]
+  ],
+  "W4220979987": [
+   [
+    2022,
+    9
+   ],
+   [
+    2023,
+    22
+   ],
+   [
+    2024,
+    23
+   ],
+   [
+    2025,
+    21
+   ],
+   [
+    2026,
+    17
+   ]
+  ],
+  "W4231170314": [],
+  "W4281961246": [
+   [
+    2022,
+    1
+   ],
+   [
+    2023,
+    13
+   ],
+   [
+    2024,
+    14
+   ],
+   [
+    2025,
+    8
+   ],
+   [
+    2026,
+    14
+   ]
+  ],
+  "W4289526978": [
+   [
+    2023,
+    7
+   ],
+   [
+    2024,
+    13
+   ],
+   [
+    2025,
+    25
+   ],
+   [
+    2026,
+    22
+   ]
+  ],
+  "W4290791568": [
+   [
+    2023,
+    11
+   ],
+   [
+    2024,
+    21
+   ],
+   [
+    2025,
+    9
+   ],
+   [
+    2026,
+    10
+   ]
+  ],
+  "W4291158197": [
+   [
+    2022,
+    1
+   ],
+   [
+    2023,
+    17
+   ],
+   [
+    2024,
+    11
+   ],
+   [
+    2025,
+    11
+   ],
+   [
+    2026,
+    20
+   ]
+  ],
+  "W4311273559": [
+   [
+    2023,
+    12
+   ],
+   [
+    2024,
+    18
+   ],
+   [
+    2025,
+    16
+   ],
+   [
+    2026,
+    20
+   ]
+  ],
+  "W4320523702": [
+   [
+    2023,
+    6
+   ],
+   [
+    2024,
+    12
+   ],
+   [
+    2025,
+    17
+   ],
+   [
+    2026,
+    24
+   ]
+  ],
+  "W4323664850": [
+   [
+    2022,
+    1
+   ],
+   [
+    2023,
+    11
+   ],
+   [
+    2024,
+    19
+   ],
+   [
+    2025,
+    33
+   ],
+   [
+    2026,
+    34
+   ]
+  ],
+  "W4378528207": [
+   [
+    2024,
+    5
+   ],
+   [
+    2025,
+    14
+   ],
+   [
+    2026,
+    11
+   ]
+  ],
+  "W4384697538": [
+   [
+    2024,
+    12
+   ],
+   [
+    2025,
+    14
+   ],
+   [
+    2026,
+    16
+   ]
+  ],
+  "W4387566431": [
+   [
+    2019,
+    1
+   ],
+   [
+    2023,
+    2
+   ],
+   [
+    2024,
+    25
+   ],
+   [
+    2025,
+    22
+   ],
+   [
+    2026,
+    27
+   ]
+  ],
+  "W4391234293": [
+   [
+    2023,
+    2
+   ],
+   [
+    2024,
+    5
+   ],
+   [
+    2025,
+    17
+   ],
+   [
+    2026,
+    23
+   ]
+  ],
+  "W4393970627": [
+   [
+    2020,
+    1
+   ],
+   [
+    2024,
+    19
+   ],
+   [
+    2025,
+    64
+   ],
+   [
+    2026,
+    74
+   ]
+  ],
+  "W4404534687": [
+   [
+    2025,
+    7
+   ],
+   [
+    2026,
+    12
+   ]
+  ],
+  "W4413117219": [
+   [
+    2026,
+    7
+   ]
+  ],
+  "W4415427662": [
+   [
+    2026,
+    2
+   ]
+  ],
+  "W4416456937": [
+   [
+    2024,
+    1
+   ],
+   [
+    2025,
+    4
+   ],
+   [
+    2026,
+    28
+   ]
+  ],
+  "W7113478515": [
+   [
+    2025,
+    1
+   ],
+   [
+    2026,
+    2
+   ]
+  ],
+  "W7152093078": []
+ },
+ "n_refs": {
+  "W2901513145": 30,
+  "W2912342920": 26,
+  "W2922191626": 33,
+  "W2925159895": 10,
+  "W2931508175": 31,
+  "W2947255818": 28,
+  "W2969678039": 37,
+  "W2989847331": 31,
+  "W2994633153": 21,
+  "W2995545336": 36,
+  "W2999395117": 23,
+  "W3000100729": 27,
+  "W3003084930": 34,
+  "W3081775773": 13,
+  "W3083961251": 40,
+  "W3089046133": 18,
+  "W3093509097": 44,
+  "W3098304440": 145,
+  "W3107370826": 26,
+  "W3121280449": 61,
+  "W3122474235": 30,
+  "W3125187123": 52,
+  "W3128350048": 18,
+  "W3131289595": 22,
+  "W3153102376": 40,
+  "W3158827677": 114,
+  "W3162307706": 25,
+  "W3169175990": 41,
+  "W3184141547": 50,
+  "W3207822236": 39,
+  "W4200468156": 110,
+  "W4211075818": 33,
+  "W4213428380": 19,
+  "W4214688667": 38,
+  "W4220979987": 48,
+  "W4231170314": 43,
+  "W4281961246": 64,
+  "W4289526978": 40,
+  "W4290791568": 71,
+  "W4291158197": 34,
+  "W4311273559": 68,
+  "W4320523702": 54,
+  "W4323664850": 38,
+  "W4378528207": 43,
+  "W4384697538": 151,
+  "W4387566431": 202,
+  "W4391234293": 78,
+  "W4393970627": 64,
+  "W4404534687": 35,
+  "W4413117219": 25,
+  "W4415427662": 18,
+  "W4416456937": 109,
+  "W7113478515": 18,
+  "W7152093078": 0
+ }
+}
