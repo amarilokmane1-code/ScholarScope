@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Researchers' publications dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0e1116);--panel:light-dark(#f4f6f8,#171b22);--ink:light-dark(#191919,#efefef);
+ --ink2:light-dark(#666666,#9c9c9c);--rule:light-dark(#e3e3e3,#2a2f38);--edge:light-dark(#cfcfcf,#3a404a);
+ --s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);
+ --s4:light-dark(#f2a600,#d28e05);--other:light-dark(#b8b8b8,#5c626c);--accent:#e6261f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:0 20px 48px}
+header{border-top:8px solid var(--accent);padding:28px 0 8px}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;font-weight:800;margin:0 0 10px;max-width:22ch}
+h2{font-size:22px;line-height:1.15;font-weight:800;margin:0 0 4px}
+p{margin:0 0 12px;max-width:70ch}.sub{color:var(--ink2)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-block:1px solid var(--rule);margin:22px 0 26px}
+.kpi{padding:14px 16px 14px 0}.kpi b{display:block;font-size:30px;line-height:1.1;font-weight:800}.kpi span{color:var(--ink2);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+section{margin-bottom:34px}
+.card{background:var(--panel);border-radius:10px;padding:16px;position:relative}
+svg{display:block;width:100%}
+#net{height:520px}@media(max-width:600px){#net{height:380px}}
+#line{height:300px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.tip{position:absolute;pointer-events:none;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.35;box-shadow:0 4px 14px #0002;opacity:0;transition:opacity .1s;max-width:260px;z-index:2}
+.tip b{display:block}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px;align-items:center}
+button.f{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button.f[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.f:focus-visible,input:focus-visible{outline:3px solid var(--s1);outline-offset:2px}
+input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);flex:1 1 220px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--ink2);border-bottom:2px solid var(--rule);padding:8px 6px;cursor:pointer;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:8px 6px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:6px;background:var(--s1);border-radius:3px;margin-top:5px}
+.note{font-size:13px;color:var(--ink2)}
+h3{font-size:17px;margin:0 0 8px}
+ol.rank{margin:0;padding-left:26px}ol.rank li{padding:6px 0;border-bottom:1px solid var(--rule)}
+ol.rank li span{color:var(--ink2)}
+.c27{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px;margin-bottom:6px}
+.c27 .track{position:relative;height:18px;background:var(--panel);border-radius:9px}
+.c27 .iv{position:absolute;top:6px;height:6px;border-radius:3px;opacity:.45}
+.c27 .pt{position:absolute;top:2px;width:14px;height:14px;border-radius:50%;margin-left:-7px;border:2px solid var(--bg)}
+pre,.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<header>
+ <h1 id="title">Four Naples researchers, one small world</h1>
+ <p class="sub" id="lede">Publications 2019–2025 crawled from OpenAlex, stored in a relational database and analysed with SQL and network science.</p>
+</header>
+<div class="kpis" id="kpis"></div>
+
+<div class="grid">
+ <section>
+  <h2>Co-authorship network</h2>
+  <p class="sub">Node size: papers in the database. Colour: research community (modularity). Seed researchers have a dark ring. Click a node to list their papers.</p>
+  <div class="card"><svg id="net" role="img" aria-label="Co-authorship network graph"></svg><div class="tip" id="tip1"></div>
+   <div class="legend" id="netlegend"></div></div>
+ </section>
+ <section>
+  <h2>Citations keep growing</h2>
+  <p class="sub">Citations received each year by the collected papers of each seed researcher.</p>
+  <div class="card"><svg id="line" role="img" aria-label="Citations per year line chart"></svg><div class="tip" id="tip2"></div>
+   <div class="legend" id="linelegend"></div></div>
+  <p class="note" id="netstats" style="margin-top:12px"></p>
+ </section>
+</div>
+
+<section id="future" hidden>
+ <h2>What happens next: forecasts checked against 2026</h2>
+ <p class="sub">A model trained on 2014–2025 ranked every pair of researchers who never wrote together. Then we looked at what really happened in 2026.</p>
+ <div class="kpis" id="labkpis" style="margin-top:12px"></div>
+ <div class="grid">
+  <div><h3>Most likely new collaborations of the four researchers</h3><ol class="rank" id="fclist"></ol></div>
+  <div><h3>Forecasts that came true in 2026</h3><ol class="rank" id="hitlist"></ol>
+   <h3 style="margin-top:22px">Citations expected in 2027</h3><div id="cit27"></div></div>
+ </div>
+ <p class="note">Link prediction validated out of time (train on old years, test on unseen years). Rank scores are not probabilities. Details in chapter 7 of the report.</p>
+</section>
+
+<section>
+ <h2 id="ptitle">All publications</h2>
+ <div class="filters" id="filters"></div>
+ <div class="scroll"><table class="stack" id="pubs"><thead><tr>
+  <th data-k="title">Title</th><th data-k="year" class="n">Year</th><th data-k="cites" class="n">Citations ▾</th><th data-k="venue">Venue</th><th data-k="field">Field</th>
+ </tr></thead><tbody></tbody></table></div>
+ <p class="note">Source: OpenAlex API, crawled 18 December 2026 by crawler/crawler.py; figures computed by analytics/analyze.py on the project database.</p>
+</section>
+</main>
+<script src="data.js"></script>
+<script>
+{
+const D = window.DATA;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const COMM = ['--s1','--s2','--s3'];
+const commColor = c => c < 3 ? `var(${COMM[c]})` : 'var(--other)';
+const SER = ['--s1','--s2','--s3','--s4'];
+const byId = Object.fromEntries(D.nodes.map(n => [n.id, n]));
+const M = D.metrics;
+const fmt = n => n.toLocaleString('en-US');
+
+// ---- KPIs
+const totalCites = D.pubs.reduce((a, p) => a + p.cites, 0);
+document.getElementById('kpis').innerHTML = [
+  [D.pubs.length, 'publications'], [D.nodes.length, 'researchers'], [fmt(totalCites), 'citations'],
+  [M.diameter, 'max hops between any two authors'], [M.n_communities, 'research communities'],
+  [D.cites.length, 'citations inside the set']
+].map(([v, l]) => `<div class="kpi"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+document.getElementById('netstats').textContent =
+  `Network: ${M.nodes} researchers, ${M.edges} co-author links, density ${M.density}, ` +
+  `clustering ${M.avg_clustering}, average distance ${M.avg_shortest_path}, modularity ${M.modularity}. ` +
+  `Highest betweenness: ${M.top_betweenness[0][0]} (${M.top_betweenness[0][1]}), the bridge between the communities.`;
+
+// ---- state
+let sel = null, sortK = 'cites', sortDir = -1, query = '';
+
+// ---- network
+const net = document.getElementById('net'), tip1 = document.getElementById('tip1');
+function drawNet() {
+  const W = net.clientWidth, H = net.clientHeight, pad = 26;
+  const xs = D.nodes.map(n => n.x), ys = D.nodes.map(n => n.y);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const X = x => pad + (x - x0) / (x1 - x0) * (W - 2 * pad), Y = y => pad + (y - y0) / (y1 - y0) * (H - 2 * pad);
+  const r = n => 3 + Math.sqrt(n.papers) * 3.2;
+  const lit = sel ? new Set([sel, ...D.edges.filter(e => e[0] === sel || e[1] === sel).flatMap(e => e.slice(0, 2))]) : null;
+  const edges = D.edges.map(([a, b, w]) => {
+    const on = !lit || a === sel || b === sel;
+    return `<line x1="${X(byId[a].x)}" y1="${Y(byId[a].y)}" x2="${X(byId[b].x)}" y2="${Y(byId[b].y)}" stroke="var(--edge)" stroke-width="${0.4 + 0.5 * w}" opacity="${on ? 0.8 : 0.12}"/>`;
+  }).join('');
+  const order = [...D.nodes].sort((a, b) => a.seed - b.seed);
+  const nodes = order.map(n => `<circle data-id="${esc(n.id)}" cx="${X(n.x)}" cy="${Y(n.y)}" r="${r(n)}" fill="${commColor(n.community)}"
+     stroke="${n.seed ? 'var(--ink)' : 'var(--bg)'}" stroke-width="${n.seed ? 2.4 : 1.2}" opacity="${!lit || lit.has(n.id) ? 1 : 0.2}" style="cursor:pointer"/>`).join('');
+  const labels = D.nodes.filter(n => n.seed).map(n =>
+    `<text x="${X(n.x)}" y="${Y(n.y) - r(n) - 6}" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)" stroke="var(--panel)" stroke-width="4" paint-order="stroke">${esc(n.name)}</text>`).join('');
+  // invisible larger hit targets
+  const hits = order.map(n => `<circle data-id="${esc(n.id)}" cx="${X(n.x)}" cy="${Y(n.y)}" r="${Math.max(r(n), 11)}" fill="transparent" style="cursor:pointer"/>`).join('');
+  net.innerHTML = edges + nodes + labels + hits;
+}
+net.addEventListener('mousemove', e => {
+  const id = e.target.dataset?.id;
+  if (!id) { tip1.style.opacity = 0; return; }
+  const n = byId[id], box = net.parentElement.getBoundingClientRect();
+  tip1.innerHTML = `<b>${esc(n.name)}</b>${esc(n.papers)} papers in the database · ${esc(n.degree)} co-authors<br>Community ${esc(n.community + 1)}${n.seed ? ' · seed researcher' : ''}`;
+  const x = e.clientX - box.left, y = e.clientY - box.top;
+  tip1.style.left = Math.min(x + 14, box.width - 270) + 'px'; tip1.style.top = (y + 14) + 'px'; tip1.style.opacity = 1;
+});
+net.addEventListener('mouseleave', () => tip1.style.opacity = 0);
+net.addEventListener('click', e => { const id = e.target.dataset?.id; setSel(id && id !== sel ? id : null); });
+document.getElementById('netlegend').innerHTML =
+  M.community_sizes.slice(0, 3).map((s, i) => `<span><i style="background:var(${COMM[i]})"></i>Community ${i + 1} (${s})</span>`).join('') +
+  `<span><i style="background:var(--other)"></i>Other communities (${M.community_sizes.slice(3).reduce((a, b) => a + b, 0)})</span>` +
+  `<span><i style="background:transparent;border:2px solid var(--ink)"></i>Seed researcher</span>`;
+
+// ---- line chart
+const line = document.getElementById('line'), tip2 = document.getElementById('tip2');
+const names = Object.keys(D.cby).sort();
+document.getElementById('linelegend').innerHTML = names.map((n, i) => `<span><i style="background:var(${SER[i]})"></i>${esc(n)}</span>`).join('');
+let LX, years = D.years;
+function drawLine(hi = -1) {
+  const W = line.clientWidth, H = line.clientHeight, L = 44, R = 24, T = 12, B = 28;
+  const max = Math.ceil(Math.max(...names.flatMap(n => D.cby[n])) / 100) * 100;
+  LX = i => L + i / (years.length - 1) * (W - L - R);
+  const Y = v => T + (1 - v / max) * (H - T - B);
+  let g = '';
+  for (let v = 0; v <= max; v += 100) g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end" font-size="13" fill="var(--ink2)">${v}</text>`;
+  g += years.map((y, i) => `<text x="${LX(i)}" y="${H - 8}" text-anchor="middle" font-size="13" fill="var(--ink2)">${y}</text>`).join('');
+  if (hi >= 0) g += `<line x1="${LX(hi)}" x2="${LX(hi)}" y1="${T}" y2="${H - B}" stroke="var(--ink2)" stroke-dasharray="3 3"/>`;
+  g += names.map((n, k) => {
+    const pts = D.cby[n].map((v, i) => `${LX(i)},${Y(v)}`).join(' ');
+    const dots = D.cby[n].map((v, i) => `<circle cx="${LX(i)}" cy="${Y(v)}" r="${i === hi ? 5 : 3.5}" fill="var(${SER[k]})" stroke="var(--panel)" stroke-width="2"/>`).join('');
+    return `<polyline points="${pts}" fill="none" stroke="var(${SER[k]})" stroke-width="2" stroke-linejoin="round"/>${dots}`;
+  }).join('');
+  line.innerHTML = g;
+}
+line.addEventListener('mousemove', e => {
+  const b = line.getBoundingClientRect(), x = e.clientX - b.left;
+  let i = 0, best = 1e9; years.forEach((_, j) => { const d = Math.abs(LX(j) - x); if (d < best) { best = d; i = j; } });
+  drawLine(i);
+  tip2.innerHTML = `<b>${years[i]}</b>` + names.map((n, k) => ({n, v: D.cby[n][i], k})).sort((a, b) => b.v - a.v)
+    .map(o => `<span><i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:var(${SER[o.k]});margin-right:6px"></i>${esc(o.n)}: ${esc(o.v)}</span>`).join('<br>');
+  const box = line.parentElement.getBoundingClientRect();
+  tip2.style.left = Math.min(LX(i) + 30, box.width - 250) + 'px'; tip2.style.top = '20px'; tip2.style.opacity = 1;
+});
+line.addEventListener('mouseleave', () => { drawLine(); tip2.style.opacity = 0; });
+
+// ---- publications table
+const filters = document.getElementById('filters');
+function drawFilters() {
+  filters.innerHTML = `<button class="f" id="f-all" aria-pressed="${!sel}">All</button>` +
+    D.seeds.map(s => `<button class="f" id="f-${esc(s.id)}" data-id="${esc(s.id)}" aria-pressed="${sel === s.id}">${esc(s.name)}</button>`).join('') +
+    `<input type="search" id="q" placeholder="Search titles, venues, fields" aria-label="Search publications" value="${esc(query)}">`;
+}
+filters.addEventListener('click', e => { if (e.target.matches('button.f')) setSel(e.target.dataset.id || null); });
+filters.addEventListener('input', e => { if (e.target.id === 'q') { query = e.target.value.toLowerCase(); drawTable(); } });
+document.querySelector('#pubs thead').addEventListener('click', e => {
+  const k = e.target.dataset.k; if (!k) return;
+  sortDir = sortK === k ? -sortDir : (k === 'title' || k === 'venue' || k === 'field' ? 1 : -1); sortK = k;
+  document.querySelectorAll('#pubs th').forEach(th => th.textContent = th.textContent.replace(/ [▾▴]$/, '') + (th.dataset.k === sortK ? (sortDir < 0 ? ' ▾' : ' ▴') : ''));
+  drawTable();
+});
+function drawTable() {
+  const maxC = Math.max(...D.pubs.map(p => p.cites));
+  const rows = D.pubs.filter(p => (!sel || p.authors.includes(sel)) &&
+      (!query || [p.title, p.venue, p.field].join(' ').toLowerCase().includes(query)))
+    .sort((a, b) => { const x = a[sortK] ?? '', y = b[sortK] ?? ''; return (x > y ? 1 : x < y ? -1 : 0) * sortDir; });
+  document.getElementById('ptitle').textContent = sel ? `Publications of ${byId[sel].name} (${rows.length})` : `All publications (${rows.length})`;
+  document.querySelector('#pubs tbody').innerHTML = rows.map(p => `<tr><td>${esc(p.title)}</td><td class="n">${esc(p.year)}</td>
+    <td class="n">${esc(p.cites)}<div class="bar" style="width:${(p.cites / maxC * 100).toFixed(1)}%;margin-left:auto"></div></td>
+    <td>${esc(p.venue)}</td><td>${esc(p.field)}</td></tr>`).join('');
+}
+function setSel(id) {
+  sel = id; drawNet(); drawFilters(); drawTable();
+  const q = document.getElementById('q'); if (document.activeElement !== q && query) q.value = query;
+}
+
+// ---- v3 forecasts
+if (D.lab) {
+  const L = D.lab;
+  document.getElementById('future').hidden = false;
+  document.getElementById('labkpis').innerHTML = [
+    [`${L.hits10} / 10`, 'top-10 predicted pairs that really co-authored in 2026'],
+    [`${L.lift}×`, 'better than a random ranking (average precision)'],
+    [L.auc, 'AUC on the 2026 hold-out year'],
+    [L.new_links, `real new collaborations among ${fmt(L.pairs)} candidate pairs`]
+  ].map(([v, l]) => `<div class="kpi"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+  document.getElementById('fclist').innerHTML = L.forecast.map(f => `<li>${esc(f.seed)} <span>+</span> <b>${esc(f.other)}</b></li>`).join('');
+  document.getElementById('hitlist').innerHTML = L.hits.map(h => `<li>${esc(h.a)} <span>+</span> ${esc(h.b)} <span>(ranked #${esc(h.rank)})</span></li>`).join('');
+  const sNames = Object.keys(L.cit2027).sort(), mx = Math.max(...sNames.map(n => L.cit2027[n].interval80[1]));
+  document.getElementById('cit27').innerHTML = sNames.map((n, k) => { const c = L.cit2027[n], pc = v => (v / mx * 100).toFixed(1) + '%';
+    return `<div class="c27"><span>${esc(n)}</span><div class="track" title="${esc(c.forecast_2027)} (80%: ${esc(c.interval80[0])}–${esc(c.interval80[1])})">
+      <div class="iv" style="left:${pc(c.interval80[0])};width:calc(${pc(c.interval80[1])} - ${pc(c.interval80[0])});background:var(${SER[k]})"></div>
+      <div class="pt" style="left:${pc(c.forecast_2027)};background:var(${SER[k]})"></div></div>
+      <span></span><span class="note">${esc(Math.round(c.forecast_2027))} citations (80% interval ${esc(Math.round(c.interval80[0]))}–${esc(Math.round(c.interval80[1]))})</span></div>`; }).join('');
+}
+
+const ro = new ResizeObserver(() => { drawNet(); drawLine(); });
+ro.observe(net); ro.observe(line);
+setSel(null);
+}
+</script>
+</body>
+</html>

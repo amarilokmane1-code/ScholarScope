@@ -1,0 +1,79 @@
+{
+ "nodes": 91,
+ "edges": 328,
+ "density": 0.08,
+ "avg_clustering": 0.871,
+ "diameter": 3,
+ "avg_shortest_path": 2.29,
+ "components": 1,
+ "n_communities": 8,
+ "community_sizes": [
+  26,
+  18,
+  14,
+  10,
+  7,
+  6,
+  6,
+  4
+ ],
+ "modularity": 0.457,
+ "top_betweenness": [
+  [
+   "Flora Amato",
+   0.502
+  ],
+  [
+   "Giancarlo Sperlí",
+   0.295
+  ],
+  [
+   "Vincenzo Moscato",
+   0.275
+  ],
+  [
+   "Antonio Picariello",
+   0.091
+  ],
+  [
+   "Francesco Moscato",
+   0.048
+  ],
+  [
+   "Giovanni Cozzolino",
+   0.042
+  ]
+ ],
+ "top_degree": [
+  [
+   "Flora Amato",
+   51
+  ],
+  [
+   "Vincenzo Moscato",
+   41
+  ],
+  [
+   "Giancarlo Sperlí",
+   40
+  ],
+  [
+   "Antonio Picariello",
+   24
+  ],
+  [
+   "Antonio Galli",
+   18
+  ],
+  [
+   "Francesco Moscato",
+   17
+  ]
+ ],
+ "seed_community": {
+  "Antonio Picariello": 1,
+  "Flora Amato": 2,
+  "Giancarlo Sperlí": 1,
+  "Vincenzo Moscato": 1
+ }
+}
