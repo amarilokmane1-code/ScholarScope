@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use ScholarScope, please cite it as below."
+title: "ScholarScope: from four researchers to the whole world"
+abstract: >-
+  An end-to-end pipeline that crawls scholarly publications from OpenAlex, stores them in a
+  constrained relational database (Oracle SQL and PL/SQL), analyses the co-authorship network,
+  forecasts future collaborations and citations with out-of-time validation, maps the
+  geography of world science and predicts the next collaborators of any researcher.
+type: software
+authors:
+  - family-names: Amari
+    given-names: Lokmane
+version: 4.0.0
+date-released: 2026-12-18
+license: Apache-2.0
+repository-code: "https://github.com/amarilokmane1-code/ScholarScope"
+keywords:
+  - scientometrics
+  - OpenAlex
+  - link prediction
+  - co-authorship network
+  - gravity model
+  - Oracle SQL
