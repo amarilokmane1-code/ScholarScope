@@ -1,0 +1,602 @@
+{
+ "split_A": {
+  "train_years": [
+   2014,
+   2018
+  ],
+  "label_years": [
+   2019,
+   2021
+  ],
+  "core_researchers": 151,
+  "candidate_pairs": 10868,
+  "new_links": 116,
+  "positive_rate": 0.01067
+ },
+ "split_B": {
+  "train_years": [
+   2018,
+   2022
+  ],
+  "label_years": [
+   2023,
+   2025
+  ],
+  "core_researchers": 175,
+  "candidate_pairs": 14673,
+  "new_links": 83,
+  "positive_rate": 0.00566
+ },
+ "retrospective": {
+  "heuristics": {
+   "cn": {
+    "auc": 0.7516,
+    "ap": 0.0291,
+    "p_at_100": 0.09,
+    "r_precision": 0.0843
+   },
+   "jaccard": {
+    "auc": 0.7526,
+    "ap": 0.0421,
+    "p_at_100": 0.1,
+    "r_precision": 0.1084
+   },
+   "adamic_adar": {
+    "auc": 0.7511,
+    "ap": 0.0328,
+    "p_at_100": 0.06,
+    "r_precision": 0.0723
+   },
+   "resource_alloc": {
+    "auc": 0.7515,
+    "ap": 0.0349,
+    "p_at_100": 0.07,
+    "r_precision": 0.0843
+   },
+   "pref_attach": {
+    "auc": 0.6526,
+    "ap": 0.0134,
+    "p_at_100": 0.03,
+    "r_precision": 0.0241
+   },
+   "katz": {
+    "auc": 0.857,
+    "ap": 0.0425,
+    "p_at_100": 0.09,
+    "r_precision": 0.0843
+   },
+   "inv_path": {
+    "auc": 0.8467,
+    "ap": 0.0254,
+    "p_at_100": 0.04,
+    "r_precision": 0.0482
+   },
+   "aa_decay": {
+    "auc": 0.7543,
+    "ap": 0.0543,
+    "p_at_100": 0.12,
+    "r_precision": 0.1325
+   }
+  },
+  "models": {
+   "logistic": {
+    "auc": 0.8439,
+    "ap": 0.0661,
+    "p_at_100": 0.13,
+    "r_precision": 0.1205
+   },
+   "gboost": {
+    "auc": 0.8355,
+    "ap": 0.0301,
+    "p_at_100": 0.03,
+    "r_precision": 0.0241
+   }
+  },
+  "ablation": {
+   "structure": {
+    "auc": 0.7531,
+    "ap": 0.0251,
+    "p_at_100": 0.04,
+    "r_precision": 0.0482
+   },
+   "structure+semantic": {
+    "auc": 0.835,
+    "ap": 0.0321,
+    "p_at_100": 0.04,
+    "r_precision": 0.0482
+   },
+   "structure+activity": {
+    "auc": 0.7424,
+    "ap": 0.0234,
+    "p_at_100": 0.05,
+    "r_precision": 0.0241
+   },
+   "semantic+activity": {
+    "auc": 0.7164,
+    "ap": 0.0221,
+    "p_at_100": 0.04,
+    "r_precision": 0.0361
+   },
+   "all": {
+    "auc": 0.8355,
+    "ap": 0.0301,
+    "p_at_100": 0.03,
+    "r_precision": 0.0241
+   }
+  },
+  "random": {
+   "ap": 0.0057,
+   "auc": 0.5
+  },
+  "bootstrap": {
+   "ap_ci95": {
+    "logistic": [
+     0.0385,
+     0.1182
+    ],
+    "aa_decay": [
+     0.0309,
+     0.1019
+    ],
+    "adamic_adar": [
+     0.0202,
+     0.06
+    ],
+    "katz": [
+     0.0276,
+     0.0785
+    ]
+   },
+   "paired": {
+    "compare": "aa_decay - adamic_adar",
+    "mean_diff": 0.0244,
+    "ci95": [
+     0.0054,
+     0.054
+    ],
+    "share_le_0": 0.001
+   }
+  },
+  "bootstrap_model_vs_aa": {
+   "compare": "logistic - adamic_adar",
+   "mean_diff": 0.0365,
+   "ci95": [
+    0.0069,
+    0.0742
+   ],
+   "share_le_0": 0.01
+  },
+  "logistic_coefficients": {
+   "cn": 0.547,
+   "jaccard": 0.829,
+   "adamic_adar": 0.163,
+   "resource_alloc": -0.637,
+   "pref_attach": 0.668,
+   "katz": -0.699,
+   "inv_path": -0.031,
+   "aa_decay": 0.453,
+   "topic_cos": 0.08,
+   "field_cos": 0.431,
+   "same_inst": 0.709,
+   "act_min": 0.08,
+   "act_max": 0.143,
+   "recent_min": 0.261
+  }
+ },
+ "prospective_2026": {
+  "train_years": [
+   2021,
+   2025
+  ],
+  "label_year": 2026,
+  "active_researchers": 272,
+  "candidate_pairs": 35899,
+  "works_2026_fetched": 2161,
+  "new_links_2026": 95,
+  "positive_rate": 0.00265,
+  "logistic": {
+   "auc": 0.8653,
+   "ap": 0.0547,
+   "p_at_100": 0.09,
+   "r_precision": 0.0842
+  },
+  "gboost": {
+   "auc": 0.8681,
+   "ap": 0.0245,
+   "p_at_100": 0.03,
+   "r_precision": 0.0316
+  },
+  "aa_decay": {
+   "auc": 0.8247,
+   "ap": 0.0471,
+   "p_at_100": 0.1,
+   "r_precision": 0.0842
+  },
+  "adamic_adar": {
+   "auc": 0.8244,
+   "ap": 0.0371,
+   "p_at_100": 0.05,
+   "r_precision": 0.0526
+  },
+  "katz": {
+   "auc": 0.8655,
+   "ap": 0.0348,
+   "p_at_100": 0.02,
+   "r_precision": 0.0211
+  },
+  "cn": {
+   "auc": 0.8237,
+   "ap": 0.0319,
+   "p_at_100": 0.05,
+   "r_precision": 0.0526
+  },
+  "pref_attach": {
+   "auc": 0.6369,
+   "ap": 0.0053,
+   "p_at_100": 0.02,
+   "r_precision": 0.0211
+  },
+  "random": {
+   "ap": 0.00265,
+   "auc": 0.5
+  },
+  "hits_top": {
+   "10": 3,
+   "25": 5,
+   "50": 7,
+   "100": 9
+  },
+  "hits_examples": [
+   {
+    "a": "Claudio Vela",
+    "b": "Giancarmine Fasano",
+    "rank": 1
+   },
+   {
+    "a": "Antonio Emmanuele",
+    "b": "Salvatore Barone",
+    "rank": 3
+   },
+   {
+    "a": "Idio Guarino",
+    "b": "Alfredo Nascita",
+    "rank": 8
+   },
+   {
+    "a": "Alfredo Nascita",
+    "b": "Francesco Cerasuolo",
+    "rank": 16
+   },
+   {
+    "a": "Marco Pota",
+    "b": "Raffaele Guarasci",
+    "rank": 24
+   },
+   {
+    "a": "Daniela Annunziata",
+    "b": "Pian Qi",
+    "rank": 37
+   },
+   {
+    "a": "Marco Postiglione",
+    "b": "Gian Marco Orlando",
+    "rank": 39
+   },
+   {
+    "a": "Marco Giacalone",
+    "b": "Egidia Cirillo",
+    "rank": 76
+   },
+   {
+    "a": "Valerio La Gatta",
+    "b": "Mosè Gallo",
+    "rank": 99
+   }
+  ]
+ },
+ "forecast_never_linked_pairs": 35761,
+ "forecast_top": [
+  {
+   "a_name": "Claudio Vela",
+   "b_name": "Giancarmine Fasano",
+   "score": 1.0,
+   "already_in_2026": true
+  },
+  {
+   "a_name": "Francesco Cerasuolo",
+   "b_name": "Giuseppe Aceto",
+   "score": 1.0,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Emmanuele",
+   "b_name": "Salvatore Barone",
+   "score": 1.0,
+   "already_in_2026": true
+  },
+  {
+   "a_name": "Liliana Cecere",
+   "b_name": "Rosario Gaeta",
+   "score": 1.0,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Filippo Pallucchini",
+   "b_name": "Anna Giabelli",
+   "score": 1.0,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Liliana Cecere",
+   "b_name": "Dajana Conte",
+   "score": 1.0,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Barbara Messina",
+   "b_name": "Mario Casillo",
+   "score": 1.0,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Idio Guarino",
+   "b_name": "Alfredo Nascita",
+   "score": 1.0,
+   "already_in_2026": true
+  },
+  {
+   "a_name": "Salvatore D’Antonio",
+   "b_name": "Alfredo Petruolo",
+   "score": 1.0,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Beatrice Paternoster",
+   "b_name": "Rosario Gaeta",
+   "score": 0.9999,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Liliana Cecere",
+   "b_name": "Beatrice Paternoster",
+   "score": 0.9999,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Angelo Lorusso",
+   "b_name": "Dajana Conte",
+   "score": 0.9999,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Giuseppe Aceto",
+   "b_name": "Davide Di Monda",
+   "score": 0.9999,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Emmanuele",
+   "b_name": "Alberto Moriconi",
+   "score": 0.9998,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Alfredo Nascita",
+   "b_name": "Francesco Cerasuolo",
+   "score": 0.9998,
+   "already_in_2026": true
+  },
+  {
+   "a_name": "Barbara Messina",
+   "b_name": "Dajana Conte",
+   "score": 0.9998,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Dajana Conte",
+   "b_name": "Rosario Gaeta",
+   "score": 0.9997,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Barbara Messina",
+   "b_name": "Rosario Gaeta",
+   "score": 0.9997,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Liliana Cecere",
+   "b_name": "Giovanni Pagano",
+   "score": 0.9997,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Roberto Chirone",
+   "b_name": "Narendra Patwardhan",
+   "score": 0.9996,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Piero Salatino",
+   "b_name": "Narendra Patwardhan",
+   "score": 0.9996,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Emmanuele",
+   "b_name": "Alessandro Cilardo",
+   "score": 0.9995,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Marco Pota",
+   "b_name": "Raffaele Guarasci",
+   "score": 0.9994,
+   "already_in_2026": true
+  },
+  {
+   "a_name": "Mario Casillo",
+   "b_name": "Rocco Loffredo",
+   "score": 0.9993,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Giuseppe Buonaiuto",
+   "b_name": "Raffaele Guarasci",
+   "score": 0.9993,
+   "already_in_2026": false
+  }
+ ],
+ "forecast_seed": [
+  {
+   "a_name": "Valerio La Gatta",
+   "b_name": "Flora Amato",
+   "score": 0.996,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Flora Amato",
+   "b_name": "Antonio Pescapè",
+   "score": 0.995,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Fabio Giampaolo",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.9948,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Flora Amato",
+   "b_name": "Andrea Vignali",
+   "score": 0.9941,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Gian Marco Orlando",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9937,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Nicola Mazzocca",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9934,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Pescapè",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.9917,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Flora Amato",
+   "b_name": "Giuseppe Aceto",
+   "score": 0.9903,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Fabio Giampaolo",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9882,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Mattia Fonisto",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.987,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Montieri",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.985,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Montieri",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.9849,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Flora Amato",
+   "b_name": "Diletta Chiaro",
+   "score": 0.9847,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Salvatore Cuomo",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.9822,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Flora Amato",
+   "b_name": "Pian Qi",
+   "score": 0.9806,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Valerio Persico",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.9798,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Domenico Amalfitano",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9792,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Elio Masciari",
+   "b_name": "Flora Amato",
+   "score": 0.9769,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Mattia Fonisto",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9756,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Anna Rita Fasolino",
+   "b_name": "Flora Amato",
+   "score": 0.9738,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Daniela Annunziata",
+   "b_name": "Vincenzo Moscato",
+   "score": 0.9736,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Franca Rocco di Torrepadula",
+   "b_name": "Flora Amato",
+   "score": 0.9713,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Mario Barbareschi",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9704,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Giampaolo Bovenzi",
+   "b_name": "Giancarlo Sperlí",
+   "score": 0.9695,
+   "already_in_2026": false
+  },
+  {
+   "a_name": "Antonio Montieri",
+   "b_name": "Flora Amato",
+   "score": 0.9687,
+   "already_in_2026": false
+  }
+ ]
+}

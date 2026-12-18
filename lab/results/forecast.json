@@ -1,0 +1,252 @@
+{
+ "papers": 1418,
+ "fields": [
+  "Computer Science",
+  "Engineering",
+  "Physics and Astronomy",
+  "Social Sciences",
+  "Medicine",
+  "Decision Sciences"
+ ],
+ "validation_2024": {
+  "n_train": 4865,
+  "n_test": 1184,
+  "methods": {
+   "last_year": {
+    "mae": 3.867,
+    "rmse": 13.113,
+    "spearman": 0.797,
+    "total_error_pct": -13.78
+   },
+   "mean_2y": {
+    "mae": 4.39,
+    "rmse": 17.594,
+    "spearman": 0.7703,
+    "total_error_pct": -23.24
+   },
+   "trend": {
+    "mae": 4.983,
+    "rmse": 9.294,
+    "spearman": 0.7239,
+    "total_error_pct": 8.18
+   },
+   "poisson_glm": {
+    "mae": 4.273,
+    "rmse": 11.901,
+    "spearman": 0.852,
+    "total_error_pct": -0.44
+   },
+   "gboost_poisson": {
+    "mae": 3.983,
+    "rmse": 18.367,
+    "spearman": 0.8715,
+    "total_error_pct": -5.72
+   }
+  },
+  "interval80_coverage": 0.886
+ },
+ "chosen_on_validation": "poisson_glm",
+ "selection_criterion": "smallest |error on the total| in the validation year 2024",
+ "test_2025": {
+  "n_train": 6049,
+  "n_test": 1310,
+  "methods": {
+   "last_year": {
+    "mae": 4.243,
+    "rmse": 15.927,
+    "spearman": 0.7966,
+    "total_error_pct": -10.2
+   },
+   "mean_2y": {
+    "mae": 4.76,
+    "rmse": 20.969,
+    "spearman": 0.7658,
+    "total_error_pct": -17.87
+   },
+   "trend": {
+    "mae": 5.176,
+    "rmse": 11.033,
+    "spearman": 0.7299,
+    "total_error_pct": 8.62
+   },
+   "poisson_glm": {
+    "mae": 4.4,
+    "rmse": 12.165,
+    "spearman": 0.8532,
+    "total_error_pct": 0.21
+   },
+   "gboost_poisson": {
+    "mae": 4.559,
+    "rmse": 24.048,
+    "spearman": 0.877,
+    "total_error_pct": 0.89
+   }
+  },
+  "interval80_coverage": 0.87
+ },
+ "holdout_2026": {
+  "n_train": 7359,
+  "n_test": 1418,
+  "methods": {
+   "last_year": {
+    "mae": 4.348,
+    "rmse": 23.464,
+    "spearman": 0.8366,
+    "total_error_pct": -1.24
+   },
+   "mean_2y": {
+    "mae": 4.95,
+    "rmse": 29.693,
+    "spearman": 0.8155,
+    "total_error_pct": -7.6
+   },
+   "trend": {
+    "mae": 5.376,
+    "rmse": 15.371,
+    "spearman": 0.7282,
+    "total_error_pct": 16.52
+   },
+   "poisson_glm": {
+    "mae": 4.417,
+    "rmse": 21.031,
+    "spearman": 0.8744,
+    "total_error_pct": 8.04
+   },
+   "gboost_poisson": {
+    "mae": 4.841,
+    "rmse": 37.681,
+    "spearman": 0.8949,
+    "total_error_pct": 4.58
+   }
+  },
+  "interval80_coverage": 0.879
+ },
+ "seed_portfolio_2025": {
+  "Vincenzo Moscato": {
+   "papers": 78,
+   "actual_2025": 647,
+   "forecast_2025": 685.4,
+   "naive_2025": 590
+  },
+  "Antonio Picariello": {
+   "papers": 43,
+   "actual_2025": 184,
+   "forecast_2025": 181.5,
+   "naive_2025": 213
+  },
+  "Giancarlo Sperlí": {
+   "papers": 62,
+   "actual_2025": 713,
+   "forecast_2025": 791.3,
+   "naive_2025": 677
+  },
+  "Flora Amato": {
+   "papers": 53,
+   "actual_2025": 141,
+   "forecast_2025": 151.9,
+   "naive_2025": 147
+  }
+ },
+ "portfolio_ratio_backtest": {
+  "n": 20,
+  "p10": 0.797,
+  "p90": 1.337,
+  "median": 0.899
+ },
+ "seed_forecast_2027": {
+  "Vincenzo Moscato": {
+   "papers": 81,
+   "observed_2026": 643,
+   "forecast_2027": 651.3,
+   "interval80": [
+    518.9,
+    870.9
+   ]
+  },
+  "Antonio Picariello": {
+   "papers": 43,
+   "observed_2026": 168,
+   "forecast_2027": 121.6,
+   "interval80": [
+    96.9,
+    162.6
+   ]
+  },
+  "Giancarlo Sperlí": {
+   "papers": 68,
+   "observed_2026": 721,
+   "forecast_2027": 762.9,
+   "interval80": [
+    607.8,
+    1020.1
+   ]
+  },
+  "Flora Amato": {
+   "papers": 58,
+   "observed_2026": 162,
+   "forecast_2027": 169.9,
+   "interval80": [
+    135.4,
+    227.2
+   ]
+  }
+ },
+ "seed_history": {
+  "Vincenzo Moscato": {
+   "2015": 21,
+   "2016": 36,
+   "2017": 96,
+   "2018": 99,
+   "2019": 171,
+   "2020": 209,
+   "2021": 309,
+   "2022": 320,
+   "2023": 570,
+   "2024": 590,
+   "2025": 652,
+   "2026": 643
+  },
+  "Antonio Picariello": {
+   "2015": 24,
+   "2016": 40,
+   "2017": 95,
+   "2018": 93,
+   "2019": 168,
+   "2020": 214,
+   "2021": 263,
+   "2022": 199,
+   "2023": 283,
+   "2024": 213,
+   "2025": 184,
+   "2026": 168
+  },
+  "Giancarlo Sperlí": {
+   "2015": 0,
+   "2016": 2,
+   "2017": 6,
+   "2018": 23,
+   "2019": 86,
+   "2020": 130,
+   "2021": 254,
+   "2022": 302,
+   "2023": 637,
+   "2024": 677,
+   "2025": 735,
+   "2026": 721
+  },
+  "Flora Amato": {
+   "2015": 18,
+   "2016": 51,
+   "2017": 104,
+   "2018": 122,
+   "2019": 172,
+   "2020": 168,
+   "2021": 159,
+   "2022": 136,
+   "2023": 169,
+   "2024": 148,
+   "2025": 146,
+   "2026": 162
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "validation": {
+  "train_years": [
+   2018,
+   2022
+  ],
+  "label_years": [
+   2023,
+   2025
+  ],
+  "core_researchers": 90,
+  "candidate_pairs": 3712,
+  "new_links": 39,
+  "positive_rate": 0.01051,
+  "auc": 0.8472,
+  "ap": 0.1185,
+  "p_at_100": 0.12,
+  "r_precision": 0.1795,
+  "lift_over_random": 11.3
+ },
+ "predictions": [
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "Stephen R. Quake",
+   "rank_score": 0.9999
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "Zhuoran Li",
+   "rank_score": 0.9996
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "Liqun Luo",
+   "rank_score": 0.9996
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "David J. Luginbuhl",
+   "rank_score": 0.9994
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "Chuanyun Xu",
+   "rank_score": 0.9973
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "D.R. Mani",
+   "rank_score": 0.9952
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "Namrata D. Udeshi",
+   "rank_score": 0.9952
+  },
+  {
+   "seed": "Jure Leskovec",
+   "new_collaborator": "Nir Yosef",
+   "rank_score": 0.9928
+  }
+ ]
+}
