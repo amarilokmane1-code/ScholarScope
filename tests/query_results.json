@@ -1,0 +1,2232 @@
+{
+ "Q1": {
+  "cols": [
+   "title",
+   "pub_year",
+   "cited_by_count"
+  ],
+  "rows": [
+   [
+    "Explainability in AI-based behavioral malware detection systems",
+    2024,
+    158
+   ],
+   [
+    "Music Recommendation via Hypergraph Embedding",
+    2022,
+    147
+   ],
+   [
+    "LSTM-based failure prediction for railway rolling stock equipment",
+    2023,
+    98
+   ],
+   [
+    "A comprehensive Benchmark for fake news detection",
+    2022,
+    92
+   ],
+   [
+    "Predictive Analysis of Healthcare-Associated Blood Stream Infections in the Neonatal Intensive Care Unit Using Artificial Intelligence: A Single Center Study",
+    2022,
+    86
+   ],
+   [
+    "Industrial cyber-physical systems protection: A methodological review",
+    2023,
+    77
+   ],
+   [
+    "An anomalous sound detection methodology for predictive maintenance",
+    2022,
+    67
+   ],
+   [
+    "Evaluating eXplainable artificial intelligence tools for hard disk drive predictive maintenance",
+    2022,
+    66
+   ],
+   [
+    "An end-to-end framework for information extraction from Italian resumes",
+    2022,
+    61
+   ],
+   [
+    "A deep attention based approach for predictive maintenance applications in IoT scenarios",
+    2023,
+    59
+   ]
+  ]
+ },
+ "Q2": {
+  "cols": [
+   "full_name",
+   "n_publications",
+   "total_citations",
+   "avg_citations"
+  ],
+  "rows": [
+   [
+    "Giancarlo Sperlí",
+    32,
+    2749,
+    85.9
+   ],
+   [
+    "Vincenzo Moscato",
+    30,
+    2353,
+    78.4
+   ],
+   [
+    "Antonio Picariello",
+    12,
+    952,
+    79.3
+   ],
+   [
+    "Flora Amato",
+    23,
+    563,
+    24.5
+   ]
+  ]
+ },
+ "Q3": {
+  "cols": [
+   "venue",
+   "publisher",
+   "n_papers"
+  ],
+  "rows": [
+   [
+    "Expert Systems with Applications",
+    "Elsevier BV",
+    8
+   ],
+   [
+    "Information",
+    "Multidisciplinary Digital Publishing Institute",
+    4
+   ]
+  ]
+ },
+ "Q4": {
+  "cols": [
+   "researcher_1",
+   "researcher_2",
+   "joint_papers"
+  ],
+  "rows": [
+   [
+    "Giancarlo Sperlí",
+    "Vincenzo Moscato",
+    23
+   ],
+   [
+    "Antonio Picariello",
+    "Giancarlo Sperlí",
+    10
+   ],
+   [
+    "Antonio Picariello",
+    "Vincenzo Moscato",
+    9
+   ],
+   [
+    "Flora Amato",
+    "Vincenzo Moscato",
+    7
+   ],
+   [
+    "Flora Amato",
+    "Antonio Picariello",
+    4
+   ],
+   [
+    "Flora Amato",
+    "Giancarlo Sperlí",
+    3
+   ]
+  ]
+ },
+ "Q5": {
+  "cols": [
+   "title",
+   "cited_by_count"
+  ],
+  "rows": [
+   [
+    "A benchmark of machine learning approaches for credit score prediction",
+    373
+   ]
+  ]
+ },
+ "Q6": {
+  "cols": [
+   "full_name"
+  ],
+  "rows": [
+   [
+    "Alessandro Barducci"
+   ],
+   [
+    "Alfonso Capozzoli"
+   ],
+   [
+    "Aniello De Santo"
+   ],
+   [
+    "Antonino Ferraro"
+   ],
+   [
+    "Antonio Galli"
+   ],
+   [
+    "Biagio Grasso"
+   ],
+   [
+    "Chang Choi"
+   ],
+   [
+    "Christian Esposito"
+   ],
+   [
+    "E. Fiore"
+   ],
+   [
+    "Elio Masciari"
+   ],
+   [
+    "Enzo Caputo"
+   ],
+   [
+    "Giuseppe Giannini"
+   ],
+   [
+    "Guido Cesaro"
+   ],
+   [
+    "Luigi De Simone"
+   ],
+   [
+    "Marcello Cinque"
+   ],
+   [
+    "Marco Savino Piscitelli"
+   ],
+   [
+    "Michela Gravina"
+   ],
+   [
+    "Mirko Pennone"
+   ],
+   [
+    "Mosè Gallo"
+   ],
+   [
+    "Sergio Zavota"
+   ],
+   [
+    "Simone Iannaccone"
+   ],
+   [
+    "Stefano Russo"
+   ],
+   [
+    "Valerio La Gatta"
+   ],
+   [
+    "Xin Su"
+   ]
+  ]
+ },
+ "Q7": {
+  "cols": [
+   "title",
+   "field_name",
+   "cited_by_count"
+  ],
+  "rows": [
+   [
+    "A benchmark of machine learning approaches for credit score prediction",
+    "Business, Management and Accounting",
+    373
+   ],
+   [
+    "Explainability in AI-based behavioral malware detection systems",
+    "Computer Science",
+    158
+   ],
+   [
+    "Music Recommendation via Hypergraph Embedding",
+    "Computer Science",
+    147
+   ],
+   [
+    "An Emotional Recommender System for Music",
+    "Computer Science",
+    133
+   ],
+   [
+    "An Edge Intelligence Empowered Recommender System Enabling Cultural Heritage Applications",
+    "Computer Science",
+    119
+   ],
+   [
+    "CAN-Bus Attack Detection With Deep Learning",
+    "Computer Science",
+    104
+   ],
+   [
+    "Evaluating eXplainable artificial intelligence tools for hard disk drive predictive maintenance",
+    "Computer Science",
+    66
+   ],
+   [
+    "A semantic-based methodology for digital forensics analysis",
+    "Computer Science",
+    60
+   ],
+   [
+    "A Fake Online Repository Generation Engine for Cyber Deception",
+    "Computer Science",
+    56
+   ],
+   [
+    "Analyse digital forensic evidences through a semantic-based methodology and NLP techniques",
+    "Computer Science",
+    55
+   ],
+   [
+    "CASTLE: Cluster-aided space transformation for local explanations",
+    "Computer Science",
+    53
+   ],
+   [
+    "Deep Learning for HDD Health Assessment: An Application Based on LSTM",
+    "Engineering",
+    109
+   ],
+   [
+    "LSTM-based failure prediction for railway rolling stock equipment",
+    "Engineering",
+    98
+   ],
+   [
+    "Industrial cyber-physical systems protection: A methodological review",
+    "Engineering",
+    77
+   ],
+   [
+    "Enhancing random forest classification with NLP in DAMEH: A system for DAta Management in eHealth Domain",
+    "Health Professions",
+    31
+   ],
+   [
+    "Predictive Analysis of Healthcare-Associated Blood Stream Infections in the Neonatal Intensive Care Unit Using Artificial Intelligence: A Single Center Study",
+    "Medicine",
+    86
+   ],
+   [
+    "A survey about community detection over On-line Social and Heterogeneous Information Networks",
+    "Physics and Astronomy",
+    87
+   ],
+   [
+    "A deep learning approach for semi-supervised community detection in Online Social Networks",
+    "Physics and Astronomy",
+    64
+   ],
+   [
+    "Legal Information Retrieval systems: State-of-the-art and open issues",
+    "Social Sciences",
+    167
+   ],
+   [
+    "A comprehensive Benchmark for fake news detection",
+    "Social Sciences",
+    92
+   ]
+  ]
+ },
+ "Q8": {
+  "cols": [
+   "name",
+   "country_code",
+   "n_authorships"
+  ],
+  "rows": [
+   [
+    "University of Naples Federico II",
+    "IT",
+    168
+   ],
+   [
+    "Consorzio Interuniversitario Nazionale per l'Informatica",
+    "IT",
+    13
+   ],
+   [
+    "Parthenope University of Naples",
+    "IT",
+    8
+   ],
+   [
+    "Vrije Universiteit Brussel",
+    "BE",
+    6
+   ],
+   [
+    "University of Campania \"Luigi Vanvitelli\"",
+    "IT",
+    5
+   ],
+   [
+    "University of Salerno",
+    "IT",
+    5
+   ],
+   [
+    "University of Milano-Bicocca",
+    "IT",
+    4
+   ],
+   [
+    "Dartmouth College",
+    "US",
+    3
+   ],
+   [
+    "University of Utah",
+    "US",
+    3
+   ],
+   [
+    "Politecnico di Torino",
+    "IT",
+    2
+   ],
+   [
+    "Universitat Politècnica de Catalunya",
+    "ES",
+    2
+   ],
+   [
+    "University of Bologna",
+    "IT",
+    2
+   ],
+   [
+    "University of Calabria",
+    "IT",
+    2
+   ],
+   [
+    "University of Molise",
+    "IT",
+    2
+   ],
+   [
+    "University of Reggio Calabria",
+    "IT",
+    2
+   ],
+   [
+    "Chosun University",
+    "KR",
+    1
+   ],
+   [
+    "Hohai University",
+    "CN",
+    1
+   ],
+   [
+    "Indian Institute of Technology Indore",
+    "IN",
+    1
+   ],
+   [
+    "Northwestern University",
+    "US",
+    1
+   ],
+   [
+    "Shaanxi Normal University",
+    "CN",
+    1
+   ]
+  ]
+ },
+ "Q9": {
+  "cols": [
+   "title",
+   "pub_year"
+  ],
+  "rows": [
+   [
+    "Generation of game contents by social media analysis and MAS planning",
+    2019
+   ],
+   [
+    "An Edge Intelligence Empowered Recommender System Enabling Cultural Heritage Applications",
+    2019
+   ],
+   [
+    "Deep Learning for HDD Health Assessment: An Application Based on LSTM",
+    2020
+   ],
+   [
+    "A Model for Verification and Validation of Law Compliance of Smart Contracts in IoT Environment",
+    2021
+   ],
+   [
+    "Generating Fake Documents Using Probabilistic Logic Graphs",
+    2021
+   ],
+   [
+    "A deep learning approach for semi-supervised community detection in Online Social Networks",
+    2021
+   ],
+   [
+    "Evaluating time series encoding techniques for Predictive Maintenance",
+    2022
+   ],
+   [
+    "An Intelligent Conversational Agent for the Legal Domain",
+    2023
+   ],
+   [
+    "SOLVE-Med: Specialized Orchestration for Leading Vertical Experts Across Medical Specialties",
+    2025
+   ],
+   [
+    "Towards one-shot federated learning: Advances, challenges, and future directions",
+    2025
+   ],
+   [
+    "Enhancing Access to Justice via LLMs in the Field of Asset Division: CREA2 and the Digital Journey",
+    2025
+   ],
+   [
+    "Deliverable 3.3 - Semantic Processing and ML/DL procedures. The Intelligent Interface Design - DEUCE Project",
+    2025
+   ]
+  ]
+ },
+ "Q10": {
+  "cols": [
+   "topic_name"
+  ],
+  "rows": [
+   [
+    "Access Control and Trust"
+   ],
+   [
+    "Artificial Intelligence in Healthcare"
+   ],
+   [
+    "Artificial Intelligence in Healthcare and Education"
+   ],
+   [
+    "Blockchain Technology Applications and Security"
+   ],
+   [
+    "Digital and Cyber Forensics"
+   ],
+   [
+    "Model-Driven Software Engineering Techniques"
+   ],
+   [
+    "Recommender Systems and Techniques"
+   ]
+  ]
+ },
+ "Q11": {
+  "cols": [
+   "keyword",
+   "n_papers"
+  ],
+  "rows": [
+   [
+    "predictive maintenance",
+    5
+   ],
+   [
+    "community detection",
+    4
+   ],
+   [
+    "explainable AI",
+    4
+   ],
+   [
+    "social networking sites",
+    4
+   ],
+   [
+    "chatbots",
+    3
+   ],
+   [
+    "cultural heritage",
+    3
+   ],
+   [
+    "natural language processing",
+    3
+   ],
+   [
+    "remaining useful life prediction",
+    3
+   ]
+  ]
+ },
+ "Q12": {
+  "cols": [
+   "field_name",
+   "n_papers",
+   "citations"
+  ],
+  "rows": [
+   [
+    "Computer Science",
+    28,
+    1432
+   ],
+   [
+    "Engineering",
+    7,
+    519
+   ],
+   [
+    "Social Sciences",
+    5,
+    293
+   ],
+   [
+    "Physics and Astronomy",
+    4,
+    249
+   ],
+   [
+    "Business, Management and Accounting",
+    3,
+    562
+   ],
+   [
+    "Medicine",
+    2,
+    88
+   ],
+   [
+    "Health Professions",
+    2,
+    60
+   ],
+   [
+    "Mathematics",
+    1,
+    162
+   ],
+   [
+    "Decision Sciences",
+    1,
+    73
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    1,
+    7
+   ]
+  ]
+ },
+ "Q13": {
+  "cols": [
+   "log_id",
+   "publication_id",
+   "old_count",
+   "new_count",
+   "changed_on"
+  ],
+  "rows": [
+   [
+    1,
+    "W3083961251",
+    373,
+    378,
+    "2026-12-18"
+   ]
+  ]
+ },
+ "Q14": {
+  "cols": [
+   "error"
+  ],
+  "rows": [
+   [
+    "ORA-20001: This publication already has a first author"
+   ]
+  ]
+ },
+ "Q15": {
+  "cols": [
+   "error"
+  ],
+  "rows": [
+   [
+    "FOREIGN KEY constraint failed"
+   ]
+  ]
+ },
+ "Q16": {
+  "cols": [
+   "full_name",
+   "rnk",
+   "title",
+   "cited_by_count"
+  ],
+  "rows": [
+   [
+    "Antonio Picariello",
+    1,
+    "A benchmark of machine learning approaches for credit score prediction",
+    373
+   ],
+   [
+    "Antonio Picariello",
+    2,
+    "An Emotional Recommender System for Music",
+    133
+   ],
+   [
+    "Antonio Picariello",
+    3,
+    "An Edge Intelligence Empowered Recommender System Enabling Cultural Heritage Applications",
+    119
+   ],
+   [
+    "Flora Amato",
+    1,
+    "CAN-Bus Attack Detection With Deep Learning",
+    104
+   ],
+   [
+    "Flora Amato",
+    2,
+    "A semantic-based methodology for digital forensics analysis",
+    60
+   ],
+   [
+    "Flora Amato",
+    3,
+    "Analyse digital forensic evidences through a semantic-based methodology and NLP techniques",
+    55
+   ],
+   [
+    "Giancarlo Sperlí",
+    1,
+    "A benchmark of machine learning approaches for credit score prediction",
+    373
+   ],
+   [
+    "Giancarlo Sperlí",
+    2,
+    "Legal Information Retrieval systems: State-of-the-art and open issues",
+    167
+   ],
+   [
+    "Giancarlo Sperlí",
+    3,
+    "An Epidemiological Neural Network Exploiting Dynamic Graph Structured Data Applied to the COVID-19 Outbreak",
+    162
+   ],
+   [
+    "Vincenzo Moscato",
+    1,
+    "A benchmark of machine learning approaches for credit score prediction",
+    373
+   ],
+   [
+    "Vincenzo Moscato",
+    2,
+    "An Epidemiological Neural Network Exploiting Dynamic Graph Structured Data Applied to the COVID-19 Outbreak",
+    162
+   ],
+   [
+    "Vincenzo Moscato",
+    3,
+    "Explainability in AI-based behavioral malware detection systems",
+    158
+   ]
+  ]
+ },
+ "Q17": {
+  "cols": [
+   "full_name",
+   "h_index_openalex",
+   "h_index_db",
+   "papers_in_db"
+  ],
+  "rows": [
+   [
+    "Giancarlo Sperlí",
+    40,
+    29,
+    32
+   ],
+   [
+    "Vincenzo Moscato",
+    46,
+    27,
+    30
+   ],
+   [
+    "Flora Amato",
+    36,
+    15,
+    23
+   ],
+   [
+    "Antonio Picariello",
+    40,
+    10,
+    12
+   ]
+  ]
+ },
+ "Q18": {
+  "cols": [
+   "full_name",
+   "cit_year",
+   "citations_in_year",
+   "cumulative"
+  ],
+  "rows": [
+   [
+    "Antonio Picariello",
+    2019,
+    13,
+    13
+   ],
+   [
+    "Antonio Picariello",
+    2020,
+    64,
+    77
+   ],
+   [
+    "Antonio Picariello",
+    2021,
+    147,
+    224
+   ],
+   [
+    "Antonio Picariello",
+    2022,
+    118,
+    342
+   ],
+   [
+    "Antonio Picariello",
+    2023,
+    194,
+    536
+   ],
+   [
+    "Antonio Picariello",
+    2024,
+    143,
+    679
+   ],
+   [
+    "Antonio Picariello",
+    2025,
+    141,
+    820
+   ],
+   [
+    "Flora Amato",
+    2019,
+    17,
+    17
+   ],
+   [
+    "Flora Amato",
+    2020,
+    25,
+    42
+   ],
+   [
+    "Flora Amato",
+    2021,
+    55,
+    97
+   ],
+   [
+    "Flora Amato",
+    2022,
+    64,
+    161
+   ],
+   [
+    "Flora Amato",
+    2023,
+    76,
+    237
+   ],
+   [
+    "Flora Amato",
+    2024,
+    94,
+    331
+   ],
+   [
+    "Flora Amato",
+    2025,
+    104,
+    435
+   ],
+   [
+    "Giancarlo Sperlí",
+    2019,
+    10,
+    10
+   ],
+   [
+    "Giancarlo Sperlí",
+    2020,
+    62,
+    72
+   ],
+   [
+    "Giancarlo Sperlí",
+    2021,
+    193,
+    265
+   ],
+   [
+    "Giancarlo Sperlí",
+    2022,
+    252,
+    517
+   ],
+   [
+    "Giancarlo Sperlí",
+    2023,
+    534,
+    1051
+   ],
+   [
+    "Giancarlo Sperlí",
+    2024,
+    580,
+    1631
+   ],
+   [
+    "Giancarlo Sperlí",
+    2025,
+    568,
+    2199
+   ],
+   [
+    "Vincenzo Moscato",
+    2019,
+    19,
+    19
+   ],
+   [
+    "Vincenzo Moscato",
+    2020,
+    60,
+    79
+   ],
+   [
+    "Vincenzo Moscato",
+    2021,
+    183,
+    262
+   ],
+   [
+    "Vincenzo Moscato",
+    2022,
+    225,
+    487
+   ],
+   [
+    "Vincenzo Moscato",
+    2023,
+    430,
+    917
+   ],
+   [
+    "Vincenzo Moscato",
+    2024,
+    446,
+    1363
+   ],
+   [
+    "Vincenzo Moscato",
+    2025,
+    497,
+    1860
+   ]
+  ]
+ },
+ "Q19": {
+  "cols": [
+   "cit_year",
+   "n_citations",
+   "previous_year",
+   "growth_pct"
+  ],
+  "rows": [
+   [
+    2019,
+    26,
+    null,
+    null
+   ],
+   [
+    2020,
+    84,
+    26,
+    223.1
+   ],
+   [
+    2021,
+    247,
+    84,
+    194.0
+   ],
+   [
+    2022,
+    315,
+    247,
+    27.5
+   ],
+   [
+    2023,
+    633,
+    315,
+    101.0
+   ],
+   [
+    2024,
+    706,
+    633,
+    11.5
+   ],
+   [
+    2025,
+    711,
+    706,
+    0.7
+   ]
+  ]
+ },
+ "Q20": {
+  "cols": [
+   "distance",
+   "n_researchers"
+  ],
+  "rows": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    41
+   ],
+   [
+    2,
+    49
+   ]
+  ]
+ },
+ "Q21": {
+  "cols": [
+   "title",
+   "influenced_papers",
+   "longest_chain"
+  ],
+  "rows": [
+   [
+    "Deep Learning for HDD Health Assessment: An Application Based on LSTM",
+    4,
+    1
+   ],
+   [
+    "Community detection based on Game Theory",
+    2,
+    2
+   ],
+   [
+    "DICO: A Graph-DB Framework for Community Detection on Big Scholarly Data",
+    2,
+    2
+   ],
+   [
+    "Exploiting Workflow Languages and Semantics for Validation of Security Policies in IoT Composite Services",
+    2,
+    2
+   ],
+   [
+    "An Edge Intelligence Empowered Recommender System Enabling Cultural Heritage Applications",
+    2,
+    1
+   ],
+   [
+    "An Emotional Recommender System for Music",
+    2,
+    1
+   ],
+   [
+    "A Fake Online Repository Generation Engine for Cyber Deception",
+    1,
+    1
+   ],
+   [
+    "A Security and Privacy Validation Methodology for e-Health Systems",
+    1,
+    1
+   ]
+  ]
+ },
+ "Q22": {
+  "cols": [
+   "field_name",
+   "pub_type",
+   "n_papers",
+   "citations"
+  ],
+  "rows": [
+   [
+    "Agricultural and Biological Sciences",
+    "article",
+    1,
+    7
+   ],
+   [
+    "Agricultural and Biological Sciences",
+    "(subtotal)",
+    1,
+    7
+   ],
+   [
+    "Business, Management and Accounting",
+    "article",
+    3,
+    562
+   ],
+   [
+    "Business, Management and Accounting",
+    "(subtotal)",
+    3,
+    562
+   ],
+   [
+    "Computer Science",
+    "article",
+    27,
+    1432
+   ],
+   [
+    "Computer Science",
+    "book-chapter",
+    1,
+    0
+   ],
+   [
+    "Computer Science",
+    "(subtotal)",
+    28,
+    1432
+   ],
+   [
+    "Decision Sciences",
+    "article",
+    1,
+    73
+   ],
+   [
+    "Decision Sciences",
+    "(subtotal)",
+    1,
+    73
+   ],
+   [
+    "Engineering",
+    "article",
+    7,
+    519
+   ],
+   [
+    "Engineering",
+    "(subtotal)",
+    7,
+    519
+   ],
+   [
+    "Health Professions",
+    "article",
+    2,
+    60
+   ],
+   [
+    "Health Professions",
+    "(subtotal)",
+    2,
+    60
+   ],
+   [
+    "Mathematics",
+    "article",
+    1,
+    162
+   ],
+   [
+    "Mathematics",
+    "(subtotal)",
+    1,
+    162
+   ],
+   [
+    "Medicine",
+    "article",
+    1,
+    86
+   ],
+   [
+    "Medicine",
+    "book-chapter",
+    1,
+    2
+   ],
+   [
+    "Medicine",
+    "(subtotal)",
+    2,
+    88
+   ],
+   [
+    "Physics and Astronomy",
+    "article",
+    4,
+    249
+   ],
+   [
+    "Physics and Astronomy",
+    "(subtotal)",
+    4,
+    249
+   ],
+   [
+    "Social Sciences",
+    "article",
+    5,
+    293
+   ],
+   [
+    "Social Sciences",
+    "(subtotal)",
+    5,
+    293
+   ],
+   [
+    "== ALL FIELDS ==",
+    "(subtotal)",
+    54,
+    3445
+   ]
+  ]
+ },
+ "Q23": {
+  "cols": [
+   "full_name",
+   "y2019",
+   "y2020",
+   "y2021",
+   "y2022",
+   "y2023",
+   "y2024",
+   "y2025"
+  ],
+  "rows": [
+   [
+    "Antonio Picariello",
+    6,
+    4,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Flora Amato",
+    5,
+    4,
+    6,
+    1,
+    1,
+    1,
+    5
+   ],
+   [
+    "Giancarlo Sperlí",
+    6,
+    6,
+    8,
+    7,
+    3,
+    2,
+    0
+   ],
+   [
+    "Vincenzo Moscato",
+    5,
+    6,
+    6,
+    7,
+    3,
+    2,
+    1
+   ]
+  ]
+ },
+ "Q24": {
+  "cols": [
+   "full_name"
+  ],
+  "rows": [
+   [
+    "Antonio Galli"
+   ],
+   [
+    "Flora Amato"
+   ],
+   [
+    "Giancarlo Sperlí"
+   ],
+   [
+    "Marco Postiglione"
+   ],
+   [
+    "Vincenzo Moscato"
+   ]
+  ]
+ },
+ "Q25": {
+  "cols": [
+   "internal_citations",
+   "shared_author_citations"
+  ],
+  "rows": [
+   [
+    20,
+    20
+   ]
+  ]
+ },
+ "Q26": {
+  "cols": [
+   "citing_paper",
+   "citing_date",
+   "cited_paper",
+   "cited_date"
+  ],
+  "rows": []
+ },
+ "Q27": {
+  "cols": [
+   "full_name",
+   "n_coauthors",
+   "joint_authorships",
+   "rnk"
+  ],
+  "rows": [
+   [
+    "Antonio Galli",
+    18,
+    39,
+    1
+   ],
+   [
+    "Francesco Moscato",
+    17,
+    42,
+    2
+   ],
+   [
+    "Giovanni Cozzolino",
+    15,
+    33,
+    3
+   ],
+   [
+    "Mattia Fonisto",
+    12,
+    18,
+    4
+   ],
+   [
+    "Marco Postiglione",
+    10,
+    22,
+    5
+   ],
+   [
+    "Antonino Ferraro",
+    10,
+    20,
+    5
+   ],
+   [
+    "Luigi Coppolino",
+    10,
+    15,
+    5
+   ],
+   [
+    "Fabio Giampaolo",
+    10,
+    11,
+    5
+   ],
+   [
+    "Valerio La Gatta",
+    9,
+    22,
+    6
+   ],
+   [
+    "Nicola Mazzocca",
+    8,
+    10,
+    7
+   ]
+  ]
+ },
+ "Q28": {
+  "cols": [
+   "full_name",
+   "h_index_openalex",
+   "h_index_db"
+  ],
+  "rows": [
+   [
+    "Giancarlo Sperlí",
+    40,
+    29
+   ],
+   [
+    "Vincenzo Moscato",
+    46,
+    27
+   ],
+   [
+    "Flora Amato",
+    36,
+    15
+   ],
+   [
+    "Antonio Picariello",
+    40,
+    10
+   ]
+  ]
+ },
+ "Q29": {
+  "cols": [
+   "DBMS_OUTPUT"
+  ],
+  "rows": [
+   [
+    "Vincenzo Moscato (A5081965427)"
+   ],
+   [
+    "  papers in DB : 30, citations: 2353, h-index (DB): 27"
+   ],
+   [
+    "  co-author    : Giancarlo Sperlí (23 papers)"
+   ],
+   [
+    "  co-author    : Antonio Galli (10 papers)"
+   ],
+   [
+    "  co-author    : Antonio Picariello (9 papers)"
+   ],
+   [
+    "No researcher named Nobody Known"
+   ]
+  ]
+ },
+ "Q30": {
+  "cols": [
+   "rnk",
+   "name",
+   "n_works",
+   "pct_world"
+  ],
+  "rows": [
+   [
+    1,
+    "China",
+    1435844,
+    17.79
+   ],
+   [
+    2,
+    "United States",
+    1310962,
+    16.25
+   ],
+   [
+    3,
+    "Indonesia",
+    793245,
+    9.83
+   ],
+   [
+    4,
+    "India",
+    533006,
+    6.6
+   ],
+   [
+    5,
+    "United Kingdom",
+    356212,
+    4.41
+   ],
+   [
+    6,
+    "Brazil",
+    318942,
+    3.95
+   ],
+   [
+    7,
+    "Germany",
+    305871,
+    3.79
+   ],
+   [
+    8,
+    "France",
+    264455,
+    3.28
+   ],
+   [
+    9,
+    "Italy",
+    225379,
+    2.79
+   ],
+   [
+    10,
+    "Spain",
+    220464,
+    2.73
+   ]
+  ]
+ },
+ "Q31": {
+  "cols": [
+   "name",
+   "rank_2000",
+   "rank_2025",
+   "places_gained"
+  ],
+  "rows": [
+   [
+    "Uzbekistan",
+    87,
+    30,
+    57
+   ],
+   [
+    "Indonesia",
+    43,
+    3,
+    40
+   ],
+   [
+    "Iraq",
+    73,
+    33,
+    40
+   ],
+   [
+    "Pakistan",
+    60,
+    22,
+    38
+   ],
+   [
+    "Saudi Arabia",
+    52,
+    21,
+    31
+   ],
+   [
+    "Iran",
+    46,
+    17,
+    29
+   ],
+   [
+    "Nigeria",
+    53,
+    26,
+    27
+   ],
+   [
+    "Malaysia",
+    44,
+    23,
+    21
+   ],
+   [
+    "Ukraine",
+    35,
+    18,
+    17
+   ],
+   [
+    "Egypt",
+    40,
+    25,
+    15
+   ],
+   [
+    "Türkiye",
+    27,
+    14,
+    13
+   ],
+   [
+    "India",
+    16,
+    4,
+    12
+   ]
+  ]
+ },
+ "Q32": {
+  "cols": [
+   "first_year_china_ahead",
+   "lead_in_2025"
+  ],
+  "rows": [
+   [
+    2025,
+    124882
+   ]
+  ]
+ },
+ "Q33": {
+  "cols": [
+   "pub_year",
+   "n_works",
+   "change_on_prev_year",
+   "moving_avg_3y",
+   "pct_open_access"
+  ],
+  "rows": [
+   [
+    2014,
+    128729,
+    null,
+    128729.0,
+    48.9
+   ],
+   [
+    2015,
+    134553,
+    5824,
+    131641.0,
+    52.5
+   ],
+   [
+    2016,
+    140876,
+    6323,
+    134719.0,
+    55.3
+   ],
+   [
+    2017,
+    144554,
+    3678,
+    139994.0,
+    57.1
+   ],
+   [
+    2018,
+    150416,
+    5862,
+    145282.0,
+    58.6
+   ],
+   [
+    2019,
+    164816,
+    14400,
+    153262.0,
+    63.1
+   ],
+   [
+    2020,
+    187058,
+    22242,
+    167430.0,
+    69.2
+   ],
+   [
+    2021,
+    187876,
+    818,
+    179917.0,
+    72.4
+   ],
+   [
+    2022,
+    187243,
+    -633,
+    187392.0,
+    73.5
+   ],
+   [
+    2023,
+    191941,
+    4698,
+    189020.0,
+    76.7
+   ],
+   [
+    2024,
+    195996,
+    4055,
+    191727.0,
+    74.4
+   ],
+   [
+    2025,
+    225379,
+    29383,
+    204439.0,
+    76.1
+   ]
+  ]
+ },
+ "Q34": {
+  "cols": [
+   "country",
+   "rn",
+   "partner",
+   "n_works"
+  ],
+  "rows": [
+   [
+    "Brazil",
+    1,
+    "United States",
+    17273
+   ],
+   [
+    "Brazil",
+    2,
+    "United Kingdom",
+    7150
+   ],
+   [
+    "Brazil",
+    3,
+    "Spain",
+    5973
+   ],
+   [
+    "China",
+    1,
+    "United States",
+    68005
+   ],
+   [
+    "China",
+    2,
+    "Hong Kong",
+    35650
+   ],
+   [
+    "China",
+    3,
+    "United Kingdom",
+    35576
+   ],
+   [
+    "Italy",
+    1,
+    "United States",
+    28174
+   ],
+   [
+    "Italy",
+    2,
+    "United Kingdom",
+    22323
+   ],
+   [
+    "Italy",
+    3,
+    "Germany",
+    19978
+   ],
+   [
+    "Nigeria",
+    1,
+    "United States",
+    5501
+   ],
+   [
+    "Nigeria",
+    2,
+    "United Kingdom",
+    3936
+   ],
+   [
+    "Nigeria",
+    3,
+    "South Africa",
+    3226
+   ],
+   [
+    "United States",
+    1,
+    "China",
+    68005
+   ],
+   [
+    "United States",
+    2,
+    "United Kingdom",
+    59521
+   ],
+   [
+    "United States",
+    3,
+    "Germany",
+    44185
+   ]
+  ]
+ },
+ "Q35": {
+  "cols": [
+   "country_a",
+   "country_b",
+   "n_works",
+   "salton"
+  ],
+  "rows": [
+   [
+    "Egypt",
+    "Saudi Arabia",
+    13943,
+    0.1574
+   ],
+   [
+    "Pakistan",
+    "Saudi Arabia",
+    12531,
+    0.1295
+   ],
+   [
+    "China",
+    "Hong Kong",
+    35650,
+    0.1218
+   ],
+   [
+    "Switzerland",
+    "Germany",
+    17391,
+    0.1065
+   ],
+   [
+    "Belgium",
+    "Netherlands",
+    8485,
+    0.1033
+   ],
+   [
+    "Germany",
+    "Netherlands",
+    17122,
+    0.0951
+   ],
+   [
+    "Germany",
+    "United Kingdom",
+    29593,
+    0.0897
+   ],
+   [
+    "United Kingdom",
+    "Netherlands",
+    17085,
+    0.088
+   ],
+   [
+    "United Kingdom",
+    "United States",
+    59521,
+    0.0871
+   ],
+   [
+    "Canada",
+    "United States",
+    42481,
+    0.0862
+   ]
+  ]
+ },
+ "Q36": {
+  "cols": [
+   "country_a",
+   "country_b",
+   "n_2014",
+   "n_2025",
+   "cagr_pct"
+  ],
+  "rows": [
+   [
+    "India",
+    "Saudi Arabia",
+    1097,
+    14320,
+    26.3
+   ],
+   [
+    "China",
+    "Saudi Arabia",
+    1223,
+    9544,
+    20.5
+   ],
+   [
+    "China",
+    "India",
+    1234,
+    7678,
+    18.1
+   ],
+   [
+    "China",
+    "Spain",
+    1641,
+    7527,
+    14.9
+   ],
+   [
+    "Egypt",
+    "Saudi Arabia",
+    3057,
+    13943,
+    14.8
+   ],
+   [
+    "United Kingdom",
+    "Hong Kong",
+    1152,
+    5139,
+    14.6
+   ],
+   [
+    "China",
+    "Italy",
+    2035,
+    8917,
+    14.4
+   ],
+   [
+    "United Kingdom",
+    "Saudi Arabia",
+    1196,
+    5199,
+    14.3
+   ],
+   [
+    "Australia",
+    "India",
+    1368,
+    5790,
+    14.0
+   ],
+   [
+    "China",
+    "United Kingdom",
+    8459,
+    35576,
+    13.9
+   ]
+  ]
+ },
+ "Q37": {
+  "cols": [
+   "region",
+   "n_works",
+   "pct_oa"
+  ],
+  "rows": [
+   [
+    "Africa",
+    409449,
+    77.8
+   ],
+   [
+    "Europe",
+    2746043,
+    77.1
+   ],
+   [
+    "Americas",
+    2152420,
+    75.5
+   ],
+   [
+    "Oceania",
+    188974,
+    73.1
+   ],
+   [
+    "Sum over countries",
+    9977107,
+    71.9
+   ],
+   [
+    "Asia",
+    4480221,
+    66.4
+   ]
+  ]
+ },
+ "Q38": {
+  "cols": [
+   "name",
+   "field",
+   "rca"
+  ],
+  "rows": [
+   [
+    "Brazil",
+    "Veterinary",
+    3.98
+   ],
+   [
+    "Nigeria",
+    "Economics, Econometrics and Finance",
+    2.43
+   ],
+   [
+    "India",
+    "Pharmacology, Toxicology and Pharmaceutics",
+    2.33
+   ],
+   [
+    "Germany",
+    "Physics and Astronomy",
+    2.05
+   ],
+   [
+    "China",
+    "Engineering",
+    2.02
+   ],
+   [
+    "Italy",
+    "Physics and Astronomy",
+    1.82
+   ],
+   [
+    "Japan",
+    "Physics and Astronomy",
+    1.82
+   ],
+   [
+    "United States",
+    "Neuroscience",
+    1.8
+   ]
+  ]
+ },
+ "Q39": {
+  "cols": [
+   "dist",
+   "countries"
+  ],
+  "rows": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    2,
+    9
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    1
+   ]
+  ]
+ },
+ "Q40": {
+  "cols": [
+   "name"
+  ],
+  "rows": [
+   [
+    "Australia"
+   ],
+   [
+    "Belgium"
+   ],
+   [
+    "Brazil"
+   ],
+   [
+    "Canada"
+   ],
+   [
+    "China"
+   ],
+   [
+    "Colombia"
+   ],
+   [
+    "Czechia"
+   ],
+   [
+    "Egypt"
+   ],
+   [
+    "Finland"
+   ],
+   [
+    "France"
+   ],
+   [
+    "Germany"
+   ],
+   [
+    "Hong Kong"
+   ],
+   [
+    "India"
+   ],
+   [
+    "Indonesia"
+   ],
+   [
+    "Iran"
+   ],
+   [
+    "Iraq"
+   ],
+   [
+    "Italy"
+   ],
+   [
+    "Japan"
+   ],
+   [
+    "Malaysia"
+   ],
+   [
+    "Mexico"
+   ],
+   [
+    "Netherlands"
+   ],
+   [
+    "Nigeria"
+   ],
+   [
+    "Norway"
+   ],
+   [
+    "Pakistan"
+   ],
+   [
+    "Poland"
+   ],
+   [
+    "Portugal"
+   ],
+   [
+    "Russia"
+   ],
+   [
+    "Saudi Arabia"
+   ],
+   [
+    "South Africa"
+   ],
+   [
+    "South Korea"
+   ],
+   [
+    "Spain"
+   ],
+   [
+    "Sweden"
+   ],
+   [
+    "Switzerland"
+   ],
+   [
+    "Taiwan"
+   ],
+   [
+    "Thailand"
+   ],
+   [
+    "Türkiye"
+   ],
+   [
+    "Ukraine"
+   ],
+   [
+    "United Kingdom"
+   ],
+   [
+    "United States"
+   ],
+   [
+    "Uzbekistan"
+   ]
+  ]
+ },
+ "Q41": {
+  "cols": [
+   "pairs",
+   "corr_log_gravity"
+  ],
+  "rows": [
+   [
+    780,
+    0.602
+   ]
+  ]
+ }
+}
