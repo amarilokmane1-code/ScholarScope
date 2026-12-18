@@ -1,0 +1,17 @@
+{
+ "algorithm": "Merkle tree, RFC 6962 (SHA-256, 0x00 leaf / 0x01 node prefixes)",
+ "source": "OpenAlex REST API (api.openalex.org)",
+ "crawled_on": "2026-12-18",
+ "datasets": {
+  "dataset.json": {
+   "records": 337,
+   "merkle_root": "5ac5512ab6ffa8347b462b511231a9b19680f3e54ee1e17a0a0fe36aaa7b459e",
+   "file_sha256": "99e17ee2cce44ec73d6cc6289224323edcad82cbee7b0a1fec1dd0a0b7b495b1"
+  },
+  "lab_dataset.json": {
+   "records": 9127,
+   "merkle_root": "ffec609c267fcd196aa4429db7db0b78d6227174acf40cd14504063f0778e3f7",
+   "file_sha256": "3f0dae34f6108b739cae22ffd809033f18e4c458344b33995960173be5924be9"
+  }
+ }
+}
